@@ -1,0 +1,230 @@
+[
+ {
+  "slug": "business-overhead-expense-disability-insurance",
+  "from": "plays within the busines",
+  "to": "plays within the business.",
+  "why": "misspelling plus missing period"
+ },
+ {
+  "slug": "business-overhead-expense-disability-insurance",
+  "from": "and roles within the business",
+  "to": "and roles within the business.",
+  "why": "missing closing period added"
+ },
+ {
+  "slug": "buy-sell-disability-insurance",
+  "from": "value for their ownership interest",
+  "to": "value for their ownership interest.",
+  "why": "missing closing period added"
+ },
+ {
+  "slug": "determining-disability-insurance-benefits",
+  "from": "or other forms of income",
+  "to": "or other forms of income.",
+  "why": "missing closing period added"
+ },
+ {
+  "slug": "disability-insurance-glossary",
+  "from": "how the benefit period is determined",
+  "to": "how the benefit period is determined.",
+  "why": "missing closing period added"
+ },
+ {
+  "slug": "disability-insurance-glossary",
+  "from": "timing of payment vary by policy",
+  "to": "timing of payment vary by policy.",
+  "why": "missing closing period added"
+ },
+ {
+  "slug": "disability-insurance-resources",
+  "from": "topic below to continue learning",
+  "to": "topic below to continue learning.",
+  "why": "missing closing period added"
+ },
+ {
+  "slug": "executive-bonus-disability-insurance",
+  "from": "employee's existing group disability coverage",
+  "to": "employee's existing group disability coverage.",
+  "why": "missing closing period added"
+ },
+ {
+  "slug": "gsi-disability-insurance",
+  "from": "eligibility depending on the carrier and program",
+  "to": "eligibility depending on the carrier and program.",
+  "why": "missing closing period added"
+ },
+ {
+  "slug": "key-person-disability-insurance",
+  "from": "organization and the financial consequences of their absence",
+  "to": "organization and the financial consequences of their absence.",
+  "why": "missing closing period added"
+ },
+ {
+  "slug": "loan-protection-disability-insurance",
+  "from": "and remaining loan term",
+  "to": "and remaining loan term.",
+  "why": "missing closing period added"
+ },
+ {
+  "slug": "loan-protection-disability-insurance",
+  "from": "protection may be appropriate",
+  "to": "protection may be appropriate.",
+  "why": "missing closing period added"
+ },
+ {
+  "slug": "long-term-disability-insurance",
+  "from": "ability to continue earning an income",
+  "to": "ability to continue earning an income.",
+  "why": "missing closing period added"
+ },
+ {
+  "slug": "multi-life-disability-insurance",
+  "from": "control over their disability insurance coverage",
+  "to": "control over their disability insurance coverage.",
+  "why": "missing closing period added"
+ },
+ {
+  "slug": "multi-life-disability-insurance",
+  "from": "advantages vary by carrie",
+  "to": "advantages vary by carrier.",
+  "why": "misspelling plus missing period"
+ },
+ {
+  "slug": "own-occupation-disability-insurance",
+  "from": "premium, and other policy provisions",
+  "to": "premium, and other policy provisions.",
+  "why": "missing closing period added"
+ },
+ {
+  "slug": "own-occupation-disability-insurance",
+  "from": "working time performing specialized duties",
+  "to": "working time performing specialized duties.",
+  "why": "missing closing period added"
+ },
+ {
+  "slug": "disability-insurance-for-blue-collar-workers",
+  "from": "and mechanics get Disability Insurance",
+  "to": "and mechanics get Disability Insurance?",
+  "why": "question missing its question mark"
+ },
+ {
+  "slug": "individual-disability-insurance-vs-group-ltd",
+  "from": "For Example, if GLTD",
+  "to": "For example, if GLTD",
+  "why": "stray mid-sentence capital letter"
+ },
+ {
+  "slug": "index",
+  "from": "requests- often times",
+  "to": "requests - often times",
+  "why": "dash spacing slip in testimonial"
+ },
+ {
+  "slug": "disability-insurance-for-government-employees",
+  "from": "Government Employees l | Source",
+  "to": "Government Employees | Source",
+  "why": "stray letter in page title"
+ },
+ {
+  "slug": "disability-insurance-for-blue-collar-workers",
+  "from": "Blue-Collar Workers  | Source",
+  "to": "Blue-Collar Workers | Source",
+  "why": "double space in page title"
+ },
+ {
+  "slug": "business-overhead-expense-quote",
+  "from": "Agents Email",
+  "to": "Agent's Email",
+  "why": "missing apostrophe, sibling forms have"
+ },
+ {
+  "slug": "business-overhead-expense-quote",
+  "from": "Agents Phone Number",
+  "to": "Agent's Phone Number",
+  "why": "missing apostrophe, sibling forms have"
+ },
+ {
+  "slug": "business-overhead-expense-quote",
+  "from": "self employed? How long?",
+  "to": "self employed, how long?",
+  "why": "question mark mid-sentence slip"
+ },
+ {
+  "slug": "copy-of-business-overhead-quote-request",
+  "from": "Agents Email",
+  "to": "Agent's Email",
+  "why": "missing apostrophe, sibling forms have"
+ },
+ {
+  "slug": "copy-of-business-overhead-quote-request",
+  "from": "Agents Phone Number",
+  "to": "Agent's Phone Number",
+  "why": "missing apostrophe, sibling forms have"
+ },
+ {
+  "slug": "copy-of-business-overhead-quote-request",
+  "from": "self employed? How long?",
+  "to": "self employed, how long?",
+  "why": "question mark mid-sentence slip"
+ },
+ {
+  "slug": "long-term-disability-quote-request",
+  "from": "Agent First/ Last Name",
+  "to": "Agent First/Last Name",
+  "why": "stray space after slash"
+ },
+ {
+  "slug": "long-term-disability-quote-request",
+  "from": "Client First/ Last Name",
+  "to": "Client First/Last Name",
+  "why": "stray space after slash"
+ },
+ {
+  "slug": "copy-of-long-term-disability-quote-re",
+  "from": "Agent First/ Last Name",
+  "to": "Agent First/Last Name",
+  "why": "stray space after slash"
+ },
+ {
+  "slug": "copy-of-long-term-disability-quote-re",
+  "from": "Client First/ Last Name",
+  "to": "Client First/Last Name",
+  "why": "stray space after slash"
+ },
+ {
+  "slug": "copy-of-long-term-disability-quote-re-1",
+  "from": "Agent First/ Last Name",
+  "to": "Agent First/Last Name",
+  "why": "stray space after slash"
+ },
+ {
+  "slug": "copy-of-long-term-disability-quote-re-1",
+  "from": "Client First/ Last Name",
+  "to": "Client First/Last Name",
+  "why": "stray space after slash"
+ },
+ {
+  "slug": "copy-of-long-term-disability-quote-re-2",
+  "from": "Agent First/ Last Name",
+  "to": "Agent First/Last Name",
+  "why": "stray space after slash"
+ },
+ {
+  "slug": "copy-of-long-term-disability-quote-re-2",
+  "from": "Client First/ Last Name",
+  "to": "Client First/Last Name",
+  "why": "stray space after slash"
+ },
+ {
+  "slug": "*",
+  "from": "9am - 6pm est.",
+  "to": "9am - 6pm Eastern",
+  "why": "time zone written as Eastern"
+ },
+ {
+  "slug": "contact-10",
+  "from": "6:00 pm est.",
+  "to": "6:00 pm Eastern",
+  "why": "time zone written as Eastern"
+ }
+]

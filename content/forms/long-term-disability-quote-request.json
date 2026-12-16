@@ -1,0 +1,283 @@
+{
+  "slug": "long-term-disability-quote-request",
+  "title": "Long Term Disability Quote Request",
+  "title_raw": "Long Term Disability Quote Request",
+  "form_aria_label": "Long Term Disability Quote Request",
+  "page_title_tag": "Long Term Disability Quote Request | Source Brokerage",
+  "page_headings": [],
+  "intro_text": [],
+  "submit_label": "Submit",
+  "success_message": "Thanks, we received your submission. We will get back to you with an illustration for your client.",
+  "success_action": "THANK_YOU_MESSAGE",
+  "success_message_seconds": 8,
+  "hidden_fields": [],
+  "conditional_rules": 0,
+  "deleted_fields_in_definition": [
+    "Is your client self employed? If so, for how long?",
+    "Desired Elimination Period",
+    "Desired Benefit Period"
+  ],
+  "fields": [
+    {
+      "kind": "text",
+      "label": "Agent First/ Last Name",
+      "required": true,
+      "name": "agent_first_last_name",
+      "wix_target": "agent_first_last_name"
+    },
+    {
+      "kind": "email",
+      "label": "Agent's Email",
+      "required": true,
+      "name": "agents_email",
+      "wix_target": "email_45c7"
+    },
+    {
+      "kind": "tel",
+      "label": "Agent's Phone Number",
+      "required": true,
+      "name": "agents_phone_number",
+      "wix_target": "phone_7f32"
+    },
+    {
+      "kind": "text",
+      "label": "Client First/ Last Name",
+      "required": true,
+      "name": "client_first_last_name",
+      "wix_target": "client_first_last_name"
+    },
+    {
+      "kind": "date",
+      "label": "Client's Date of Birth",
+      "required": true,
+      "name": "clients_date_of_birth",
+      "parts": [
+        "Month",
+        "Day",
+        "Year"
+      ],
+      "part_placeholders": [
+        "Month",
+        "Day",
+        "Year"
+      ],
+      "month_options": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December"
+      ],
+      "note": "Month is a dropdown; its options are not in the static HTML, so January..December is assumed.",
+      "wix_target": "birthday_303d"
+    },
+    {
+      "kind": "checkbox_group",
+      "label": "Client's Sex",
+      "required": true,
+      "name": "clients_sex",
+      "options": [
+        "Male",
+        "Female"
+      ],
+      "single_choice_likely": true,
+      "note": "Original uses checkboxes (multi-select) for what is logically a single choice.",
+      "wix_target": "sex"
+    },
+    {
+      "kind": "checkbox_group",
+      "label": "Tobacco Use (All Nicotine Products)",
+      "required": true,
+      "name": "tobacco_use_all_nicotine_products",
+      "options": [
+        "Yes",
+        "No",
+        "Quit within 12 months"
+      ],
+      "single_choice_likely": true,
+      "note": "Original uses checkboxes (multi-select) for what is logically a single choice.",
+      "wix_target": "smoker"
+    },
+    {
+      "kind": "text",
+      "label": "Client's State of Residence",
+      "required": true,
+      "name": "clients_state_of_residence",
+      "wix_target": "clients_state_of_residence"
+    },
+    {
+      "kind": "text",
+      "label": "Client's Occupation (Industry and Title/Position)",
+      "required": true,
+      "name": "clients_occupation_industry_and_title_position",
+      "wix_target": "occupation_duties"
+    },
+    {
+      "kind": "textarea",
+      "label": "Description of Client's Occupational Duties",
+      "required": true,
+      "name": "description_of_clients_occupational_duties",
+      "wix_target": "description_of_clients_occupational_duties"
+    },
+    {
+      "kind": "text",
+      "label": "Length of time in occupation",
+      "required": true,
+      "name": "length_of_time_in_occupation",
+      "wix_target": "length_of_time_in_occupation"
+    },
+    {
+      "kind": "checkbox_group",
+      "label": "Is your client a government employee?",
+      "required": true,
+      "name": "is_your_client_a_government_employee",
+      "options": [
+        "Yes (State Gov. Employee)",
+        "Yes (Federal Gov. Employee)",
+        "No"
+      ],
+      "single_choice_likely": true,
+      "note": "Original uses checkboxes (multi-select) for what is logically a single choice.",
+      "wix_target": "government_employee"
+    },
+    {
+      "kind": "radio_group",
+      "label": "Is your client self-employed?",
+      "required": true,
+      "name": "is_your_client_self_employed",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "wix_target": "is_your_client_self_employed"
+    },
+    {
+      "kind": "radio_group",
+      "label": "If your client is self-employed, how long?",
+      "required": false,
+      "name": "if_your_client_is_self_employed_how_long",
+      "options": [
+        "Less than one year",
+        "Less than two years",
+        "2+ Years"
+      ],
+      "wix_target": "if_your_client_is_self_employed_how_long"
+    },
+    {
+      "kind": "radio_group",
+      "label": "Does Your Client Have Existing Coverage?",
+      "required": true,
+      "name": "does_your_client_have_existing_coverage",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "wix_target": "does_your_client_have_existing_coverage"
+    },
+    {
+      "kind": "text",
+      "label": "(If Applicable) Is your client's existing disability insurance an individual or group policy?",
+      "required": false,
+      "name": "if_applicable_is_your_clients_existing_disability_insurance",
+      "wix_target": "if_applicable_is_your_clients_existing_disability_insurance_an_i"
+    },
+    {
+      "kind": "text",
+      "label": "(If Applicable) Percentage of income and maximum monthly benefit covered by group disability policy",
+      "required": false,
+      "name": "if_applicable_percentage_of_income_and_maximum_monthly_benef",
+      "wix_target": "if_applicable_percentage_of_income_and_maximum_monthly_benefit_c"
+    },
+    {
+      "kind": "radio_group",
+      "label": "(If Applicable) If your client's coverage is a group disability policy, who pays the premium?",
+      "required": false,
+      "name": "if_applicable_if_your_clients_coverage_is_a_group_disability",
+      "options": [
+        "Employer",
+        "Employee/Individual"
+      ],
+      "wix_target": "if_applicable_if_your_clients_coverage_is_a_group_disability_pol"
+    },
+    {
+      "kind": "text",
+      "label": "(If Applicable) If your client's coverage is an individual disability policy, what is their monthly benefit amount, benefit period, and elimination period?",
+      "required": false,
+      "name": "if_applicable_if_your_clients_coverage_is_an_individual_disa",
+      "wix_target": "if_applicable_if_your_clients_coverage_is_an_individual_disabili"
+    },
+    {
+      "kind": "text",
+      "label": "Client's Taxable Income",
+      "required": true,
+      "name": "clients_taxable_income",
+      "wix_target": "clients_annual_taxable_income",
+      "label_raw": "Client's Taxable Income "
+    },
+    {
+      "kind": "text",
+      "label": "Any Unearned Income (ex: rental properties, VA disability, etc.)?",
+      "required": false,
+      "name": "any_unearned_income_ex_rental_properties_va_disability_etc",
+      "wix_target": "any_unearned_income_ex_rental_properties"
+    },
+    {
+      "kind": "text",
+      "label": "Desired Benefit Amount",
+      "required": true,
+      "name": "desired_benefit_amount",
+      "wix_target": "desired_benefit_amount"
+    },
+    {
+      "kind": "radio_group",
+      "label": "Desired Elimination Period",
+      "required": true,
+      "name": "desired_elimination_period",
+      "options": [
+        "30 Days",
+        "60 Days",
+        "90 Days",
+        "180 Days",
+        "365 Days",
+        "730 Days"
+      ],
+      "wix_target": "desired_elimination_period_1"
+    },
+    {
+      "kind": "radio_group",
+      "label": "Desired Benefit Period",
+      "required": true,
+      "name": "desired_benefit_period",
+      "options": [
+        "2 Years",
+        "5 Years",
+        "10 Years",
+        "To Age 65",
+        "To Age 67",
+        "To Age 70"
+      ],
+      "wix_target": "desired_benefit_period_1"
+    },
+    {
+      "kind": "textarea",
+      "label": "List any medical impairments (include medications, dates and client build).",
+      "required": true,
+      "name": "list_any_medical_impairments_include_medications_dates_and_c",
+      "wix_target": "list_any_medical_impairments_include_medications_dates_and_clien"
+    },
+    {
+      "kind": "consent",
+      "label": "I understand this is only a preliminary quote and approval may change during underwriting.",
+      "required": true,
+      "name": "i_understand_this_is_only_a_preliminary_quote_and_approval_m",
+      "wix_target": "form_field_6290"
+    }
+  ]
+}

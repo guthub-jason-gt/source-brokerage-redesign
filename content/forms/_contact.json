@@ -1,0 +1,51 @@
+{
+  "slug": "_contact",
+  "submit_label": "Send",
+  "success_message": "Thanks for submitting!",
+  "pages_with_form": [
+    "business-disability-insurance",
+    "contact-10",
+    "disability-insurance-carriers",
+    "disability-insurance-markets",
+    "disability-insurance-resources",
+    "individual-disability-insurance",
+    "specialized-disability-insurance-solutions"
+  ],
+  "identical_on_all_pages": true,
+  "form_element_ids": [
+    "comp-l3s2w7q8",
+    "comp-lvldcyw02",
+    "comp-msp05w711",
+    "comp-msp54rhk",
+    "comp-msqh1ymz3",
+    "comp-msxbabid3",
+    "comp-msxidwv8"
+  ],
+  "inside_main_on_all_pages": true,
+  "fields": [
+    {
+      "kind": "text",
+      "label": "First Name",
+      "required": false,
+      "name": "first_name"
+    },
+    {
+      "kind": "text",
+      "label": "Last Name",
+      "required": false,
+      "name": "last_name"
+    },
+    {
+      "kind": "email",
+      "label": "Email",
+      "required": true,
+      "name": "email"
+    },
+    {
+      "kind": "textarea",
+      "label": "Message",
+      "required": false,
+      "name": "message"
+    }
+  ]
+}

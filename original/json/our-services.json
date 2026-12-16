@@ -1,0 +1,358 @@
+{
+ "head": {
+  "title": "Our Services | Source Brokerage",
+  "desc": "",
+  "ogimg": ""
+ },
+ "header": [
+  {
+   "t": "linkopen",
+   "href": "https://www.sourcebrokerage.com"
+  },
+  {
+   "t": "img",
+   "src": "https://static.wixstatic.com/media/1c1eb5_c603470a6e624f599982234cb08c4fd6~mv2.png",
+   "alt": "",
+   "w": "209",
+   "h": "209"
+  },
+  {
+   "t": "linkclose"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<a href=\"https://www.sourcebrokerage.com\">About Us</a>",
+    "<a href=\"https://www.sourcebrokerage.com/our-services\">Our Services</a>",
+    "<a href=\"https://www.sourcebrokerage.com/disability-insurance-learning-center\">Learning Center</a>",
+    "<a href=\"https://www.sourcebrokerage.com/disability-insurance-carriers\">Our Carriers</a>",
+    "<a href=\"https://www.sourcebrokerage.com/quotes\">Quotes</a>",
+    "<a href=\"https://www.sourcebrokerage.com\">Testimonials</a>",
+    "<a href=\"https://www.sourcebrokerage.com/contact-10\">Contact</a>",
+    "More..."
+   ]
+  }
+ ],
+ "main": [
+  {
+   "t": "section",
+   "id": "comp-lldwhp7i"
+  },
+  {
+   "t": "section",
+   "id": "comp-j6s9hi2x"
+  },
+  {
+   "t": "h2",
+   "html": "OUR SERVICES",
+   "text": "OUR SERVICES",
+   "cls": "font_2 wixui-rich-text__text"
+  },
+  {
+   "t": "h4",
+   "html": "Disability insurance specialists at your fingertips...",
+   "text": "Disability insurance specialists at your fingertips...",
+   "cls": "font_4 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/contact-10",
+   "text": "Let's Talk",
+   "target": "_self"
+  },
+  {
+   "t": "section",
+   "id": "comp-m6tjudwu"
+  },
+  {
+   "t": "section",
+   "id": "comp-j6sarzzu"
+  },
+  {
+   "t": "h6",
+   "html": "WHO WE ARE",
+   "text": "WHO WE ARE",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "We are a team of experienced professional insurance experts who are passionate about helping you navigate the complex world of disability insurance. With years of industry knowledge, we are well-equipped to guide you through the process of selecting the right coverage that suits your client's unique needs.",
+   "text": "We are a team of experienced professional insurance experts who are passionate about helping you navigate the complex world of disability insurance. With years of industry knowledge, we are well-equipped to guide you through the process of selecting the right coverage that suits your client's unique needs.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "WHAT SETS US APART",
+   "text": "WHAT SETS US APART",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Expertise:</strong> Our deep understanding of disability insurance enables us to provide tailored recommendations that align with your client's specific situation.",
+    "<strong>Personalized Approach:</strong> We recognize that each individual's circumstances are distinct. Our approach is personalized, ensuring that you receive the attention and solutions that you and your client truly need.",
+    "<strong>Transparency:</strong> We believe in open communication and transparency. Our team will explain policy details, terms, and conditions in clear language, so you can make informed decisions.",
+    "<strong>Diverse Options:</strong> We offer a range of disability insurance plans from reputable providers, giving you the flexibility to choose a plan that fits your preferences and budget.",
+    "<strong>Agent and Client-Centric Focus: </strong>Your satisfaction is our priority. From initial consultation to ongoing support, we are committed to providing a seamless experience."
+   ]
+  },
+  {
+   "t": "h6",
+   "html": "OUR SERVICES",
+   "text": "OUR SERVICES",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Consultation:</strong> Our experts will work closely with you to assess your client's current situation and goals, guiding you towards the most suitable disability insurance options.",
+    "<strong>Policy Selection:</strong> With a variety of plans available, we'll help you compare and choose the policy that offers the right coverage and benefits for your needs.",
+    "<strong>Application Assistance:</strong> Navigating the application process can be daunting. We'll provide guidance and support to ensure your application is completed accurately and efficiently.",
+    "<strong>Underwriting Process Assistance: </strong>A case manager will be assigned to your case from the moment you send us the application until policy issue. Any questions or concerns you may have, we will be here to help."
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Ready to secure your client's financial future with reliable disability insurance? Reach out to us today for a personalized consultation.",
+   "text": "Ready to secure your client's financial future with reliable disability insurance? Reach out to us today for a personalized consultation.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/contact-10",
+   "text": "Contact Us",
+   "target": "_self"
+  },
+  {
+   "t": "h2",
+   "html": "Need Further Support?",
+   "text": "Need Further Support?",
+   "cls": "font_2 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "At Source Brokerage, we specialize in disability insurance and offer flexible solutions designed to empower agents. Whether you prefer to fish on your own or let us handle everything, we’ve got the right setup to help you succeed.",
+   "text": "At Source Brokerage, we specialize in disability insurance and offer flexible solutions designed to empower agents. Whether you prefer to fish on your own or let us handle everything, we’ve got the right setup to help you succeed.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "What We Offer:",
+   "text": "What We Offer:",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "Fishing on Your Own: If you’re ready to take the reins, we provide everything you need to wholesale disability insurance independently. You bring the client, and we’ll work with you directly to close the deal. It’s all about giving you the tools and flexibility to fish at your own pace."
+   ]
+  },
+  {
+   "t": "ul",
+   "items": [
+    "Fishing with a Guide: Not quite ready to go it alone? When you work with us, you’ll have a specialist guiding you through the process. We collaborate with you and your client to ensure the best solutions are offered, and together we close the deal. It’s the perfect balance of support and independence."
+   ]
+  },
+  {
+   "t": "ul",
+   "items": [
+    "Fishing for You: If you’d prefer to focus on bringing in clients while we handle everything, simply refer your client to us. We’ll take care of all the details—opening, closing, and everything in between—ensuring your client receives expert service while you earn a referral fee."
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Why Choose Us?",
+   "text": "Why Choose Us?",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "Expertise at Every Level: No matter how much or how little you want to be involved, we offer personalized service and industry-leading expertise to ensure your clients get the best disability insurance options."
+   ]
+  },
+  {
+   "t": "section",
+   "id": "comp-m6tj3vqh"
+  },
+  {
+   "t": "img",
+   "src": "https://static.wixstatic.com/media/nsplsh_ce8bfb911fa74986b009e3209f6a5e78~mv2.jpg",
+   "alt": "Image by Loov 12",
+   "w": "315",
+   "h": "388"
+  },
+  {
+   "t": "p",
+   "html": "Wholesale",
+   "text": "Wholesale",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "Advisor &lt;---> Advisor",
+   "text": "Advisor <---> Advisor",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Fishing On Your Own",
+   "text": "Fishing On Your Own",
+   "cls": "font_4 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Advisors utilize Source Brokerage expertise to find the best coverage for your client.",
+   "text": "Advisors utilize Source Brokerage expertise to find the best coverage for your client.",
+   "cls": "font_4 wixui-rich-text__text"
+  },
+  {
+   "t": "img",
+   "src": "https://static.wixstatic.com/media/11062b_469194f8936e4ee3b33556fdbdf7ef57~mv2.jpeg",
+   "alt": "Fishing",
+   "w": "315",
+   "h": "388"
+  },
+  {
+   "t": "p",
+   "html": "Specialist",
+   "text": "Specialist",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Closes",
+   "text": "Closes",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "Advisor &lt;---> Specialist",
+   "text": "Advisor <---> Specialist",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Fishing With A Guide",
+   "text": "Fishing With A Guide",
+   "cls": "font_4 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Source Brokerage assists advisors with selling Disability Insurance, moving agent towards fishing on their own.",
+   "text": "Source Brokerage assists advisors with selling Disability Insurance, moving agent towards fishing on their own.",
+   "cls": "font_4 wixui-rich-text__text"
+  },
+  {
+   "t": "img",
+   "src": "https://static.wixstatic.com/media/4591290a27934dcda000e8d689f6892c.jpg",
+   "alt": "Fishing Bait",
+   "w": "315",
+   "h": "388"
+  },
+  {
+   "t": "p",
+   "html": "Specialist Opens &amp; Closes",
+   "text": "Specialist Opens & Closes",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "Specialist &lt;---> Specialist",
+   "text": "Specialist <---> Specialist",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Fishing For You",
+   "text": "Fishing For You",
+   "cls": "font_4 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "We sell Disability Insurance for our advisors and pay a referral fee.",
+   "text": "We sell Disability Insurance for our advisors and pay a referral fee.",
+   "cls": "font_4 wixui-rich-text__text"
+  }
+ ],
+ "footer": [
+  {
+   "t": "h2",
+   "html": "<strong>CONTACT US</strong>",
+   "text": "CONTACT US",
+   "cls": "font_2 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "CONTACT",
+   "text": "CONTACT",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "LOCATION",
+   "text": "LOCATION",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "OPENING HOURS",
+   "text": "OPENING HOURS",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Email: <a href=\"mailto:quotes@sourcebrokerage.com\">quotes@sourcebrokerage.com</a><br> Phone: 888.543.3634<br>",
+   "text": "Email: quotes@sourcebrokerage.com Phone: 888.543.3634",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "13650 Fiddlesticks Blvd. #202-177, Fort Myers, FL 33912",
+   "text": "13650 Fiddlesticks Blvd. #202-177, Fort Myers, FL 33912",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Mon - Fri: 9am - 6pm est.",
+   "text": "Mon - Fri: 9am - 6pm est.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Saturday: Closed",
+   "text": "Saturday: Closed",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Sunday: Closed",
+   "text": "Sunday: Closed",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "mailto:keith@sourcebrokerage.com?subject=Athlete%20Coverage%20Interest",
+   "text": "Let's Talk",
+   "target": "_self"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/our-services",
+   "text": "Back to Top",
+   "target": "_self"
+  },
+  {
+   "t": "p",
+   "html": "© 2026 Source Brokerage, LLC. All Rights Reserved.",
+   "text": "© 2026 Source Brokerage, LLC. All Rights Reserved.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Source Brokerage, LLC of Fort Myers, Florida, founded in 1992, is independently owned and operated and is not affiliated with the Indianapolis-based Source Brokerage acquired by Simplicity Group",
+   "text": "Source Brokerage, LLC of Fort Myers, Florida, founded in 1992, is independently owned and operated and is not affiliated with the Indianapolis-based Source Brokerage acquired by Simplicity Group",
+   "cls": "font_8 wixui-rich-text__text"
+  }
+ ]
+}

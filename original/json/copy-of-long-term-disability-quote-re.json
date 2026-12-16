@@ -1,0 +1,707 @@
+{
+ "head": {
+  "title": "Key Person Quote Re... | Source Brokerage",
+  "desc": "",
+  "ogimg": ""
+ },
+ "header": [
+  {
+   "t": "linkopen",
+   "href": "https://www.sourcebrokerage.com"
+  },
+  {
+   "t": "img",
+   "src": "https://static.wixstatic.com/media/1c1eb5_c603470a6e624f599982234cb08c4fd6~mv2.png",
+   "alt": "",
+   "w": "209",
+   "h": "209"
+  },
+  {
+   "t": "linkclose"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<a href=\"https://www.sourcebrokerage.com\">About Us</a>",
+    "<a href=\"https://www.sourcebrokerage.com/our-services\">Our Services</a>",
+    "<a href=\"https://www.sourcebrokerage.com/disability-insurance-learning-center\">Learning Center</a>",
+    "<a href=\"https://www.sourcebrokerage.com/disability-insurance-carriers\">Our Carriers</a>",
+    "<a href=\"https://www.sourcebrokerage.com/quotes\">Quotes</a>",
+    "<a href=\"https://www.sourcebrokerage.com\">Testimonials</a>",
+    "<a href=\"https://www.sourcebrokerage.com/contact-10\">Contact</a>",
+    "More..."
+   ]
+  }
+ ],
+ "main": [
+  {
+   "t": "section",
+   "id": "comp-mqs1moo2"
+  },
+  {
+   "t": "img",
+   "src": "https://static.wixstatic.com/media/11062b_8a70e43fdc90473eab04c3dfc330a449~mv2.jpg",
+   "alt": "",
+   "w": "980",
+   "h": "2579"
+  },
+  {
+   "t": "form",
+   "fields": [
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Agent First/ Last Name *",
+     "for": "form-field-input-391f1f1b-8822-4ed3-e77f-49354e919487-comp-mqs1nd14-",
+     "id": "form-field-label-391f1f1b-8822-4ed3-e77f-49354e919487-comp-mqs1nd14-",
+     "value": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": null,
+     "placeholder": null,
+     "required": true,
+     "text": "",
+     "for": null,
+     "id": "form-field-input-391f1f1b-8822-4ed3-e77f-49354e919487-comp-mqs1nd14-",
+     "value": ""
+    },
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Agent's Email *",
+     "for": "form-field-input-33322419-179c-4d12-eda5-4ac23a0b211c-comp-mqs1nd14-",
+     "id": "form-field-label-33322419-179c-4d12-eda5-4ac23a0b211c-comp-mqs1nd14-",
+     "value": null
+    },
+    {
+     "tag": "input",
+     "type": "email",
+     "name": null,
+     "placeholder": null,
+     "required": true,
+     "text": "",
+     "for": null,
+     "id": "form-field-input-33322419-179c-4d12-eda5-4ac23a0b211c-comp-mqs1nd14-",
+     "value": ""
+    },
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Agent's Phone Number *",
+     "for": "form-field-input-6dfecf27-855d-4013-151c-ceeb2cd887c9-comp-mqs1nd14-",
+     "id": "form-field-label-6dfecf27-855d-4013-151c-ceeb2cd887c9-comp-mqs1nd14-",
+     "value": null
+    },
+    {
+     "tag": "button",
+     "type": "button",
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": null,
+     "value": null
+    },
+    {
+     "tag": "input",
+     "type": "phone",
+     "name": null,
+     "placeholder": null,
+     "required": true,
+     "text": "",
+     "for": null,
+     "id": "form-field-input-6dfecf27-855d-4013-151c-ceeb2cd887c9-comp-mqs1nd14-",
+     "value": ""
+    },
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Client First/ Last Name *",
+     "for": "form-field-input-0e409825-700a-457e-7d9d-4c5874635890-comp-mqs1nd14-",
+     "id": "form-field-label-0e409825-700a-457e-7d9d-4c5874635890-comp-mqs1nd14-",
+     "value": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": null,
+     "placeholder": null,
+     "required": true,
+     "text": "",
+     "for": null,
+     "id": "form-field-input-0e409825-700a-457e-7d9d-4c5874635890-comp-mqs1nd14-",
+     "value": ""
+    },
+    {
+     "tag": "button",
+     "type": "button",
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Month",
+     "for": null,
+     "id": "label-for-id_-11184",
+     "value": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": null,
+     "placeholder": "Day",
+     "required": true,
+     "text": "",
+     "for": null,
+     "id": "label-for-id-11188",
+     "value": ""
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": null,
+     "placeholder": "Year",
+     "required": true,
+     "text": "",
+     "for": null,
+     "id": "label-for-id-11191",
+     "value": ""
+    },
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Male",
+     "for": null,
+     "id": null,
+     "value": null
+    },
+    {
+     "tag": "input",
+     "type": "checkbox",
+     "name": "Client's Sex",
+     "placeholder": null,
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": "checkbox-11194",
+     "value": null
+    },
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Female",
+     "for": null,
+     "id": null,
+     "value": null
+    },
+    {
+     "tag": "input",
+     "type": "checkbox",
+     "name": "Client's Sex",
+     "placeholder": null,
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": "checkbox-11197",
+     "value": null
+    },
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Yes",
+     "for": null,
+     "id": null,
+     "value": null
+    },
+    {
+     "tag": "input",
+     "type": "checkbox",
+     "name": "Tobacco Use (All Nicotine Products)",
+     "placeholder": null,
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": "checkbox-11200",
+     "value": null
+    },
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "No",
+     "for": null,
+     "id": null,
+     "value": null
+    },
+    {
+     "tag": "input",
+     "type": "checkbox",
+     "name": "Tobacco Use (All Nicotine Products)",
+     "placeholder": null,
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": "checkbox-11203",
+     "value": null
+    },
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Quit within 12 months",
+     "for": null,
+     "id": null,
+     "value": null
+    },
+    {
+     "tag": "input",
+     "type": "checkbox",
+     "name": "Tobacco Use (All Nicotine Products)",
+     "placeholder": null,
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": "checkbox-11206",
+     "value": null
+    },
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Client's State of Residence *",
+     "for": "form-field-input-e6e66fc2-474c-4c00-fb03-f9ace3843ae0-comp-mqs1nd14-",
+     "id": "form-field-label-e6e66fc2-474c-4c00-fb03-f9ace3843ae0-comp-mqs1nd14-",
+     "value": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": null,
+     "placeholder": null,
+     "required": true,
+     "text": "",
+     "for": null,
+     "id": "form-field-input-e6e66fc2-474c-4c00-fb03-f9ace3843ae0-comp-mqs1nd14-",
+     "value": ""
+    },
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Client's Occupation (Industry and Title/Position) *",
+     "for": "form-field-input-90b70ffa-62c8-4be8-d7ae-d887a6ffe908-comp-mqs1nd14-",
+     "id": "form-field-label-90b70ffa-62c8-4be8-d7ae-d887a6ffe908-comp-mqs1nd14-",
+     "value": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": null,
+     "placeholder": null,
+     "required": true,
+     "text": "",
+     "for": null,
+     "id": "form-field-input-90b70ffa-62c8-4be8-d7ae-d887a6ffe908-comp-mqs1nd14-",
+     "value": ""
+    },
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Description of Client's Occupational Duties *",
+     "for": "form-field-input-8db5fcfb-b022-4ad9-c0ca-00fdf477c1e3-comp-mqs1nd14-",
+     "id": "form-field-label-8db5fcfb-b022-4ad9-c0ca-00fdf477c1e3-comp-mqs1nd14-",
+     "value": null
+    },
+    {
+     "tag": "textarea",
+     "type": null,
+     "name": null,
+     "placeholder": "",
+     "required": true,
+     "text": "",
+     "for": null,
+     "id": "form-field-input-8db5fcfb-b022-4ad9-c0ca-00fdf477c1e3-comp-mqs1nd14-",
+     "value": null
+    },
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Length of time in occupation *",
+     "for": "form-field-input-ff6ce93a-2479-496d-ecda-91d4bc06d8c8-comp-mqs1nd14-",
+     "id": "form-field-label-ff6ce93a-2479-496d-ecda-91d4bc06d8c8-comp-mqs1nd14-",
+     "value": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": null,
+     "placeholder": null,
+     "required": true,
+     "text": "",
+     "for": null,
+     "id": "form-field-input-ff6ce93a-2479-496d-ecda-91d4bc06d8c8-comp-mqs1nd14-",
+     "value": ""
+    },
+    {
+     "tag": "input",
+     "type": "radio",
+     "name": "is_your_client_self_employed",
+     "placeholder": null,
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": null,
+     "value": "Yes"
+    },
+    {
+     "tag": "input",
+     "type": "radio",
+     "name": "is_your_client_self_employed",
+     "placeholder": null,
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": null,
+     "value": "No"
+    },
+    {
+     "tag": "input",
+     "type": "radio",
+     "name": "if_your_client_is_self_employed_how_long",
+     "placeholder": null,
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": null,
+     "value": "Less than one year"
+    },
+    {
+     "tag": "input",
+     "type": "radio",
+     "name": "if_your_client_is_self_employed_how_long",
+     "placeholder": null,
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": null,
+     "value": "Less than two years"
+    },
+    {
+     "tag": "input",
+     "type": "radio",
+     "name": "if_your_client_is_self_employed_how_long",
+     "placeholder": null,
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": null,
+     "value": "2+ Years"
+    },
+    {
+     "tag": "input",
+     "type": "radio",
+     "name": "does_your_client_have_existing_coverage",
+     "placeholder": null,
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": null,
+     "value": "Yes"
+    },
+    {
+     "tag": "input",
+     "type": "radio",
+     "name": "does_your_client_have_existing_coverage",
+     "placeholder": null,
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": null,
+     "value": "No"
+    },
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "(If Applicable) If your client's coverage is an individual key person policy, what is their monthly benefit amount, benefit period, and elimination period?",
+     "for": "form-field-input-02ee72f7-9927-468b-83ff-f99a7429a991-comp-mqs1nd14-",
+     "id": "form-field-label-02ee72f7-9927-468b-83ff-f99a7429a991-comp-mqs1nd14-",
+     "value": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": "form-field-input-02ee72f7-9927-468b-83ff-f99a7429a991-comp-mqs1nd14-",
+     "value": ""
+    },
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Client's Taxable Income *",
+     "for": "form-field-input-2e149461-a120-4ca2-070d-75a89f0ff15b-comp-mqs1nd14-",
+     "id": "form-field-label-2e149461-a120-4ca2-070d-75a89f0ff15b-comp-mqs1nd14-",
+     "value": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": null,
+     "placeholder": null,
+     "required": true,
+     "text": "",
+     "for": null,
+     "id": "form-field-input-2e149461-a120-4ca2-070d-75a89f0ff15b-comp-mqs1nd14-",
+     "value": ""
+    },
+    {
+     "tag": "input",
+     "type": "radio",
+     "name": "desired_elimination_period_1",
+     "placeholder": null,
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": null,
+     "value": "90 Days"
+    },
+    {
+     "tag": "input",
+     "type": "radio",
+     "name": "desired_elimination_period_1",
+     "placeholder": null,
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": null,
+     "value": "180 Days"
+    },
+    {
+     "tag": "input",
+     "type": "radio",
+     "name": "desired_elimination_period_1",
+     "placeholder": null,
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": null,
+     "value": "365 Days"
+    },
+    {
+     "tag": "input",
+     "type": "radio",
+     "name": "desired_elimination_period_1",
+     "placeholder": null,
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": null,
+     "value": "730 Days"
+    },
+    {
+     "tag": "input",
+     "type": "radio",
+     "name": "desired_benefit_period_1",
+     "placeholder": null,
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": null,
+     "value": "Lump Sum"
+    },
+    {
+     "tag": "input",
+     "type": "radio",
+     "name": "desired_benefit_period_1",
+     "placeholder": null,
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": null,
+     "value": "Combo (Lump Sum and Monthly Benefit)"
+    },
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "List any medical impairments (include medications, dates and client build). *",
+     "for": "form-field-input-86dc1733-09b5-47f4-b463-d04bfbf8286c-comp-mqs1nd14-",
+     "id": "form-field-label-86dc1733-09b5-47f4-b463-d04bfbf8286c-comp-mqs1nd14-",
+     "value": null
+    },
+    {
+     "tag": "textarea",
+     "type": null,
+     "name": null,
+     "placeholder": "",
+     "required": true,
+     "text": "",
+     "for": null,
+     "id": "form-field-input-86dc1733-09b5-47f4-b463-d04bfbf8286c-comp-mqs1nd14-",
+     "value": null
+    },
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "I understand this is only a preliminary quote and approval may change during underwriting. *",
+     "for": null,
+     "id": null,
+     "value": null
+    },
+    {
+     "tag": "input",
+     "type": "checkbox",
+     "name": null,
+     "placeholder": null,
+     "required": true,
+     "text": "",
+     "for": null,
+     "id": "checkbox-11249",
+     "value": null
+    },
+    {
+     "tag": "button",
+     "type": "button",
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Submit",
+     "for": null,
+     "id": null,
+     "value": null
+    }
+   ],
+   "text": "Agent First/ Last Name | * | Agent's Email | * | Agent's Phone Number | * | Client First/ Last Name | * | Client's Date of Birth | * | Month | Month | Day | Year | Client's Sex | * | Male | Female | Tobacco Use (All Nicotine Products) | * | Yes | No | Quit within 12 months | Client's State of Residence | * | Client's Occupation (Industry and Title/Position) | * | Description of Client's Occupational Duties | * | Length of time in occupation | * | Is your client self-employed? | * | | Yes | | No | If your client is self-employed, how long? | | Less than one year | | Less than two years | | 2+ Years | Does Your Client Have Existing Key Person Coverage? | * | | Yes | | No | (If Applicable) If your client's coverage is an individual key person policy, what is their monthly benefit amount, benefit period, and elimination period? | Client's Taxable Income | * | Desired Elimination Period | * | | 90 Days | | 180 Days | | 365 Days | | 730 Days | Desired Benefit Period | * | | Lump Sum | | Combo (Lump Sum and Monthly Benefit) | List any medical impairments (include medications, dates and client build). | * | I understand this is only a preliminary quote and approval may change during underwriting. | * | Submit"
+  }
+ ],
+ "footer": [
+  {
+   "t": "h2",
+   "html": "<strong>CONTACT US</strong>",
+   "text": "CONTACT US",
+   "cls": "font_2 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "CONTACT",
+   "text": "CONTACT",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "LOCATION",
+   "text": "LOCATION",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "OPENING HOURS",
+   "text": "OPENING HOURS",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Email: <a href=\"mailto:quotes@sourcebrokerage.com\">quotes@sourcebrokerage.com</a><br> Phone: 888.543.3634<br>",
+   "text": "Email: quotes@sourcebrokerage.com Phone: 888.543.3634",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "13650 Fiddlesticks Blvd. #202-177, Fort Myers, FL 33912",
+   "text": "13650 Fiddlesticks Blvd. #202-177, Fort Myers, FL 33912",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Mon - Fri: 9am - 6pm est.",
+   "text": "Mon - Fri: 9am - 6pm est.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Saturday: Closed",
+   "text": "Saturday: Closed",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Sunday: Closed",
+   "text": "Sunday: Closed",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "mailto:keith@sourcebrokerage.com?subject=Athlete%20Coverage%20Interest",
+   "text": "Let's Talk",
+   "target": "_self"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/copy-of-long-term-disability-quote-re",
+   "text": "Back to Top",
+   "target": "_self"
+  },
+  {
+   "t": "p",
+   "html": "© 2026 Source Brokerage, LLC. All Rights Reserved.",
+   "text": "© 2026 Source Brokerage, LLC. All Rights Reserved.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Source Brokerage, LLC of Fort Myers, Florida, founded in 1992, is independently owned and operated and is not affiliated with the Indianapolis-based Source Brokerage acquired by Simplicity Group",
+   "text": "Source Brokerage, LLC of Fort Myers, Florida, founded in 1992, is independently owned and operated and is not affiliated with the Indianapolis-based Source Brokerage acquired by Simplicity Group",
+   "cls": "font_8 wixui-rich-text__text"
+  }
+ ]
+}

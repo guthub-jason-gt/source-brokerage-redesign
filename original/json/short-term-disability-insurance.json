@@ -1,0 +1,395 @@
+{
+ "head": {
+  "title": "Short-Term Disability Insurance | Source Brokerage",
+  "desc": "Learn how Short-Term Disability Insurance can provide temporary income protection during a qualifying illness, injury, or other covered disability.",
+  "ogimg": ""
+ },
+ "header": [
+  {
+   "t": "linkopen",
+   "href": "https://www.sourcebrokerage.com"
+  },
+  {
+   "t": "img",
+   "src": "https://static.wixstatic.com/media/1c1eb5_c603470a6e624f599982234cb08c4fd6~mv2.png",
+   "alt": "",
+   "w": "209",
+   "h": "209"
+  },
+  {
+   "t": "linkclose"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<a href=\"https://www.sourcebrokerage.com\">About Us</a>",
+    "<a href=\"https://www.sourcebrokerage.com/our-services\">Our Services</a>",
+    "<a href=\"https://www.sourcebrokerage.com/disability-insurance-learning-center\">Learning Center</a>",
+    "<a href=\"https://www.sourcebrokerage.com/disability-insurance-carriers\">Our Carriers</a>",
+    "<a href=\"https://www.sourcebrokerage.com/quotes\">Quotes</a>",
+    "<a href=\"https://www.sourcebrokerage.com\">Testimonials</a>",
+    "<a href=\"https://www.sourcebrokerage.com/contact-10\">Contact</a>",
+    "More..."
+   ]
+  }
+ ],
+ "main": [
+  {
+   "t": "section",
+   "id": "comp-msrmomoo"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Short Term Disability Insurance</strong>",
+   "text": "Short Term Disability Insurance",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Short-Term Disability Insurance is designed to help replace a portion of an individual's earned income during a temporary disability caused by a qualifying illness or injury.",
+   "text": "Short-Term Disability Insurance is designed to help replace a portion of an individual's earned income during a temporary disability caused by a qualifying illness or injury.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "With shorter elimination periods and benefit periods than Long-Term Disability Insurance, Short-Term Disability coverage is designed to provide income protection during the early stages of a disability while an individual is unable to work.",
+   "text": "With shorter elimination periods and benefit periods than Long-Term Disability Insurance, Short-Term Disability coverage is designed to provide income protection during the early stages of a disability while an individual is unable to work.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "section",
+   "id": "comp-msrmomor"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>What Is Short-Term Disability Insurance?</strong>",
+   "text": "What Is Short-Term Disability Insurance?",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Short-Term Disability Insurance provides benefits for qualifying disabilities that temporarily prevent or limit an individual's ability to work.",
+   "text": "Short-Term Disability Insurance provides benefits for qualifying disabilities that temporarily prevent or limit an individual's ability to work.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Coverage generally begins after a relatively short elimination period and provides benefits for a limited period of time. Depending on the coverage, Short-Term Disability Insurance may be offered through an employer or purchased as individual coverage.",
+   "text": "Coverage generally begins after a relatively short elimination period and provides benefits for a limited period of time. Depending on the coverage, Short-Term Disability Insurance may be offered through an employer or purchased as individual coverage.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "The purpose is to help protect income during shorter periods of disability when someone may otherwise have to rely on savings, paid leave, or other financial resources.",
+   "text": "The purpose is to help protect income during shorter periods of disability when someone may otherwise have to rely on savings, paid leave, or other financial resources.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>How Does Short-Term Disability Insurance Work?</strong>",
+   "text": "How Does Short-Term Disability Insurance Work?",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A Short-Term Disability policy establishes a benefit amount, elimination period, benefit period, and other provisions that determine when benefits may be payable.",
+   "text": "A Short-Term Disability policy establishes a benefit amount, elimination period, benefit period, and other provisions that determine when benefits may be payable.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "If an insured experiences a qualifying disability, benefits generally begin after the applicable elimination period has been satisfied and can continue while the insured remains eligible, up to the policy's maximum benefit period.",
+   "text": "If an insured experiences a qualifying disability, benefits generally begin after the applicable elimination period has been satisfied and can continue while the insured remains eligible, up to the policy's maximum benefit period.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Because Short-Term Disability Insurance is designed for temporary disabilities, elimination periods are generally shorter than those commonly associated with Long-Term Disability Insurance.",
+   "text": "Because Short-Term Disability Insurance is designed for temporary disabilities, elimination periods are generally shorter than those commonly associated with Long-Term Disability Insurance.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Short-Term vs. Long-Term Disability Insurance</strong>",
+   "text": "Short-Term vs. Long-Term Disability Insurance",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Short-Term and Long-Term Disability Insurance both help protect earned income, but they are designed to address different periods of financial risk.",
+   "text": "Short-Term and Long-Term Disability Insurance both help protect earned income, but they are designed to address different periods of financial risk.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Short-Term Disability Insurance generally has a shorter elimination period and provides benefits for a limited period of time.",
+   "text": "Short-Term Disability Insurance generally has a shorter elimination period and provides benefits for a limited period of time.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Long-Term Disability Insurance generally has a longer elimination period and is designed to provide protection against disabilities that could continue for years or potentially through a stated age.",
+   "text": "Long-Term Disability Insurance generally has a longer elimination period and is designed to provide protection against disabilities that could continue for years or potentially through a stated age.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "The two types of coverage can complement one another, with Short-Term Disability helping address the initial period of a disability and Long-Term Disability providing protection if the disability continues.",
+   "text": "The two types of coverage can complement one another, with Short-Term Disability helping address the initial period of a disability and Long-Term Disability providing protection if the disability continues.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Short-Term Disability Insurance and Maternity</strong>",
+   "text": "Short-Term Disability Insurance and Maternity",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Short-Term Disability Insurance may provide benefits associated with pregnancy and childbirth, but how benefits are determined can vary significantly by policy.",
+   "text": "Short-Term Disability Insurance may provide benefits associated with pregnancy and childbirth, but how benefits are determined can vary significantly by policy.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Many policies provide benefits when pregnancy, childbirth, or related complications result in a qualifying disability under the terms of the policy. Benefit periods may vary depending on the circumstances of the delivery and the insured's recovery.",
+   "text": "Many policies provide benefits when pregnancy, childbirth, or related complications result in a qualifying disability under the terms of the policy. Benefit periods may vary depending on the circumstances of the delivery and the insured's recovery.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "There are also limited Short-Term Disability Insurance options that may provide a defined benefit following childbirth even when there are no complications or the insured does not otherwise meet a traditional definition of disability.",
+   "text": "There are also limited Short-Term Disability Insurance options that may provide a defined benefit following childbirth even when there are no complications or the insured does not otherwise meet a traditional definition of disability.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Since maternity provisions, waiting periods, pre-existing condition limitations, and benefit structures can vary considerably, it is important to understand how a specific policy addresses pregnancy and childbirth before coverage is purchased.",
+   "text": "Since maternity provisions, waiting periods, pre-existing condition limitations, and benefit structures can vary considerably, it is important to understand how a specific policy addresses pregnancy and childbirth before coverage is purchased.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Who Should Consider Short-Term Disability Insurance?</strong>",
+   "text": "Who Should Consider Short-Term Disability Insurance?",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Short-Term Disability Insurance may be worth considering for individuals who rely on their paycheck and would have difficulty absorbing a temporary interruption in income.",
+   "text": "Short-Term Disability Insurance may be worth considering for individuals who rely on their paycheck and would have difficulty absorbing a temporary interruption in income.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "It may be particularly relevant for individuals who:",
+   "text": "It may be particularly relevant for individuals who:",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "Have limited emergency savings",
+    "Do not have employer-provided Short-Term Disability coverage",
+    "Have limited paid sick leave or paid time off",
+    "Are self-employed",
+    "Want protection during the waiting period before Long-Term Disability benefits may begin",
+    "Depend heavily on earned income to meet regular financial obligations"
+   ]
+  },
+  {
+   "t": "p",
+   "html": "The need for Short-Term Disability Insurance often depends on how long an individual could comfortably continue meeting their expenses without receiving a paycheck.",
+   "text": "The need for Short-Term Disability Insurance often depends on how long an individual could comfortably continue meeting their expenses without receiving a paycheck.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Is Short-Term Disability Insurance Necessary If You Have Long-Term Disability Insurance?</strong>",
+   "text": "Is Short-Term Disability Insurance Necessary If You Have Long-Term Disability Insurance?",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "The two types of coverage protect against different risks.",
+   "text": "The two types of coverage protect against different risks.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Someone with sufficient emergency savings or employer-provided benefits may be comfortable self-funding the period before their Long-Term Disability Insurance begins.",
+   "text": "Someone with sufficient emergency savings or employer-provided benefits may be comfortable self-funding the period before their Long-Term Disability Insurance begins.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Others may prefer Short-Term Disability coverage to help reduce the financial impact of a temporary disability and bridge the gap before Long-Term Disability benefits become available.",
+   "text": "Others may prefer Short-Term Disability coverage to help reduce the financial impact of a temporary disability and bridge the gap before Long-Term Disability benefits become available.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "The appropriate approach depends on the individual's savings, existing benefits, financial obligations, and overall income protection strategy.",
+   "text": "The appropriate approach depends on the individual's savings, existing benefits, financial obligations, and overall income protection strategy.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Frequently Asked Questions</strong>",
+   "text": "Frequently Asked Questions",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "How quickly can Short-Term Disability benefits begin?",
+   "text": "How quickly can Short-Term Disability benefits begin?",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Short-Term Disability policies generally have relatively short elimination periods, but the specific waiting period varies by policy.",
+   "text": "Short-Term Disability policies generally have relatively short elimination periods, but the specific waiting period varies by policy.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "How long are Short-Term Disability benefits paid?",
+   "text": "How long are Short-Term Disability benefits paid?",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Benefits are generally available for a limited period established by the policy. The maximum benefit period varies depending on the coverage selected.",
+   "text": "Benefits are generally available for a limited period established by the policy. The maximum benefit period varies depending on the coverage selected.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "Does Short-Term Disability Insurance cover pregnancy and childbirth?",
+   "text": "Does Short-Term Disability Insurance cover pregnancy and childbirth?",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Potentially. Many Short-Term Disability policies may provide benefits when pregnancy, childbirth, or related complications result in a qualifying disability. There are also limited options that may provide a defined benefit for childbirth without complications. Coverage, eligibility requirements, waiting periods, and benefit provisions vary by policy.",
+   "text": "Potentially. Many Short-Term Disability policies may provide benefits when pregnancy, childbirth, or related complications result in a qualifying disability. There are also limited options that may provide a defined benefit for childbirth without complications. Coverage, eligibility requirements, waiting periods, and benefit provisions vary by policy.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "Can someone have both Short-Term and Long-Term Disability Insurance?",
+   "text": "Can someone have both Short-Term and Long-Term Disability Insurance?",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Yes. The two can work together, with Short-Term Disability addressing shorter periods of income loss and Long-Term Disability protecting against more extended disabilities.",
+   "text": "Yes. The two can work together, with Short-Term Disability addressing shorter periods of income loss and Long-Term Disability protecting against more extended disabilities.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h2",
+   "html": "Is Short-Term Disability Insurance available outside of an employer?",
+   "text": "Is Short-Term Disability Insurance available outside of an employer?",
+   "cls": "font_2 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Individual Short-Term Disability Insurance may be available depending on the individual's occupation, location, and available insurance products.",
+   "text": "Individual Short-Term Disability Insurance may be available depending on the individual's occupation, location, and available insurance products.",
+   "cls": "font_7 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Continue Learning</strong>",
+   "text": "Continue Learning",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/individual-disability-insurance",
+   "text": "Individual DI Hub",
+   "target": "_self"
+  }
+ ],
+ "footer": [
+  {
+   "t": "h2",
+   "html": "<strong>CONTACT US</strong>",
+   "text": "CONTACT US",
+   "cls": "font_2 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "CONTACT",
+   "text": "CONTACT",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "LOCATION",
+   "text": "LOCATION",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "OPENING HOURS",
+   "text": "OPENING HOURS",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Email: <a href=\"mailto:quotes@sourcebrokerage.com\">quotes@sourcebrokerage.com</a><br> Phone: 888.543.3634<br>",
+   "text": "Email: quotes@sourcebrokerage.com Phone: 888.543.3634",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "13650 Fiddlesticks Blvd. #202-177, Fort Myers, FL 33912",
+   "text": "13650 Fiddlesticks Blvd. #202-177, Fort Myers, FL 33912",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Mon - Fri: 9am - 6pm est.",
+   "text": "Mon - Fri: 9am - 6pm est.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Saturday: Closed",
+   "text": "Saturday: Closed",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Sunday: Closed",
+   "text": "Sunday: Closed",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "mailto:keith@sourcebrokerage.com?subject=Athlete%20Coverage%20Interest",
+   "text": "Let's Talk",
+   "target": "_self"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/short-term-disability-insurance",
+   "text": "Back to Top",
+   "target": "_self"
+  },
+  {
+   "t": "p",
+   "html": "© 2026 Source Brokerage, LLC. All Rights Reserved.",
+   "text": "© 2026 Source Brokerage, LLC. All Rights Reserved.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Source Brokerage, LLC of Fort Myers, Florida, founded in 1992, is independently owned and operated and is not affiliated with the Indianapolis-based Source Brokerage acquired by Simplicity Group",
+   "text": "Source Brokerage, LLC of Fort Myers, Florida, founded in 1992, is independently owned and operated and is not affiliated with the Indianapolis-based Source Brokerage acquired by Simplicity Group",
+   "cls": "font_8 wixui-rich-text__text"
+  }
+ ]
+}

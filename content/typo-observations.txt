@@ -1,0 +1,100 @@
+TYPO OBSERVATIONS - noticed but NOT fixed (owner to decide)
+Source: original/json/*.json, all 43 pages read in full (header, main, footer, page titles, form labels).
+Format: [slug] exact text -- note.   "*" = site-wide.
+
+A. PUNCTUATION / SENTENCE-LEVEL (left alone because the fix is not purely mechanical)
+
+1. [multi-life-disability-insurance] "Coverage can be customized to the individual and is typically portable" followed by a separate paragraph containing only "." -- the closing period sits alone in its own paragraph block (stray line on the page). Needs the lone "." paragraph removed and the period joined to the sentence.
+2. [multi-life-disability-insurance] "Group Long-Term Disability Provides coverage to eligible employees under a group insurance contract." -- the bold label "Group Long-Term Disability" and its description share one paragraph (line break only), whereas the sibling "Multi-Life Disability Insurance" label is its own paragraph. Reads as a run-on.
+3. [*] footer: "Source Brokerage, LLC of Fort Myers, Florida, founded in 1992, is independently owned and operated and is not affiliated with the Indianapolis-based Source Brokerage acquired by Simplicity Group" -- full sentence with no closing period (no sibling sentence to compare, so not fixed).
+4. [loan-protection-disability-insurance] "benefits may help address scheduled loan payment." -- probably "payments" (plural is used elsewhere on the page: "scheduled payments").
+5. [individual-disability-insurance-vs-group-ltd] "benefits are typically taxable. Whereas Individual Disability Insurance benefits are generally non-taxable." -- sentence fragment starting with "Whereas". (Only the capital in "For Example," was fixed.)
+6. [index] "Our team of professionals are dedicated to providing exceptional service" -- subject/verb agreement ("team ... is").
+7. [index] testimonial: "requests- often times replying to emails way after 5pm.”" -- only the dash spacing was fixed; "often times" (oftentimes) and "5pm" left as written. Attribution "-Sarah Brannon Dozier with Peachtree Planning" has a hyphen with no space.
+8. Comma used where sibling FAQ answers use a period after the opening word (comma splice):
+   [disability-insurance-for-athletes] "No, Permanent Total Disability can address career-ending disabilities, while other"
+   [excess-high-limit-disability-insurance] "Not always, excess and traditional disability insurance policies may contain"
+   [excess-high-limit-disability-insurance] "Yes, excess coverage is commonly considered after"
+   [disability-insurance-underwriting] "Potentially, certain underwriting decisions may be eligible for reconsideration"
+   [difficult-to-place-disability-insurance] "Potentially, if the circumstances that originally prevented traditional coverage change, an individual"
+   [disability-insurance-for-blue-collar-workers] "Yes, these and many other skilled-trade occupations"
+   [disability-insurance-for-government-employees] "Yes, available coverage depends on the individual's specific duties"
+   [disability-insurance-for-business-owners] "Yes, self-employed individuals may qualify" / "Yes, because different policies can protect"
+   [disability-insurance-for-retirement-savings] "Yes, because the coverages address different financial needs, they may be used together"
+9. [our-services] "A case manager will be assigned to your case from the moment you send us the application until policy issue." vs [index] "...until policy is issued." -- same paragraph, two wordings.
+10. [our-services] "guiding you towards the most suitable" vs [index] "guiding you toward the most suitable" -- same sentence, two spellings.
+11. [our-services] "We are a team of experienced professional insurance experts" vs [index] "We are a team of experienced insurance professionals" -- same paragraph, two wordings.
+12. [our-services] "Advisors utilize Source Brokerage expertise to find the best coverage for your client." -- switches from "Advisors" to "your client".
+13. [our-services] "Source Brokerage assists advisors with selling Disability Insurance, moving agent towards fishing on their own." -- "moving agent" (missing article / singular vs plural).
+14. [contact-10] "please don’t hesitate to call us or email us. We'd love to help!" -- curly apostrophe and straight apostrophe in the same paragraph. Same mix on [our-services] ("we’ve", "you’re" vs "we'll", "client's").
+15. [*] footer "Mon - Fri: 9am - 6pm est." and [contact-10] "9:00 am – 6:00 pm est." -- "est." lower case with a period (usually "EST" / "ET"); the two pages also format the hours differently.
+
+B. HYPHENATION / NAMING INCONSISTENCIES (defensible either way - not fixed)
+
+16. [long-term-disability-insurance] H1 "Long Term Disability Insurance" and page title "Long Term Disability Insurance | Source Brokerage" vs body "Long-Term Disability Insurance" (hyphenated everywhere else on the page).
+17. [individual-disability-insurance] card heading "Long Term Disability Insurance" directly beside "Short-Term Disability Insurance".
+18. [short-term-disability-insurance] H1 "Short Term Disability Insurance" vs page title and body "Short-Term Disability Insurance".
+19. [long-term-disability-quote-request] title "Long Term Disability Quote Request" and description "Request a long term disability insurance quote."; [quotes] buttons "Long Term Disability", "Short Term Disability".
+20. [excess-high-limit-disability-insurance] title "Excess & High Limit Disability Insurance" vs H1 "Excess & High-Limit Disability Insurance".
+21. [difficult-to-place-disability-insurance] title "Difficult to Place Disability Insurance" vs H1 "Difficult-to-Place Disability Insurance".
+22. [disability-insurance-learning-center] "Policies may be individual or employer based, and can be shown as short term, long term, or a combination of both." -- unhyphenated; "can be shown as" also reads oddly.
+23. [business-overhead-expense-quote, copy-of-business-overhead-quote-request] "self employed" vs "self-employed" on the other four quote forms.
+24. [quotes] button "Buy/Sell (DBO)" and [copy-of-business-overhead-quote-request] title "Buy/Sell Quote Request" vs "Buy-Sell" everywhere in the Learning Center.
+25. [quotes] button "Loan Indemnification", [copy-of-long-term-disability-quote-re-1] title "Loan DI Quote Request" / "individual loan indemnification policy" vs "Loan Protection Disability Insurance" in the Learning Center.
+26. "individual disability insurance" (lower case) on [individual-disability-insurance], [key-person-disability-insurance], [executive-bonus-disability-insurance], [multi-life-disability-insurance], [long-term-disability-insurance], [own-occupation-disability-insurance] vs "Individual Disability Insurance" (capitalised) on most other pages; both forms appear inside [long-term-disability-insurance] ("Existing individual disability insurance" / "Individual Disability Insurance may be used").
+27. "Business disability insurance" lower case on [business-disability-insurance], [disability-insurance-for-doctors-dentists] vs "Business Disability Insurance" on [disability-insurance-for-business-owners], [disability-insurance-for-blue-collar-workers].
+28. FAQ headings capitalise "Disability Insurance" on some pages ("Can someone get Disability Insurance after being declined?") and not on others ([cost-of-disability-insurance] "How much does disability insurance cost?", [own-occupation-disability-insurance] "What does Own-Occupation mean in disability insurance?").
+29. Title-case headings with a lower-case "is"/"can":
+   [business-overhead-expense-disability-insurance] "What is Business Overhead Expense Disability Insurance?", "What Business Expenses can BOE Help Cover?", "How is a BOE Benefit Amount Determined?"
+   [loan-protection-disability-insurance] "What is Loan Protection Disability Insurance?", "What Loan Information is Typically Needed?"
+   (other pages use "What Is ...?" / "How Is ...?")
+30. [business-disability-insurance] card heading "Key Person Disability Solutions" -- the other five cards end in "Insurance" and the target page is "Key Person Disability Insurance".
+31. [business-overhead-expense-disability-insurance] H1 "Business Overhead Expense" (no "Disability Insurance") and title "Business Overhead Disability Insurance | Source Brokerage" (no "Expense").
+32. [disability-insurance-for-doctors-dentists] title "Disability Insurance for Doctors & Dentists" vs H1 "Disability Insurance for Physicians & Dentists".
+33. [disability-insurance-for-pilots] title "Disability Insurance for Pilots" vs H1 "Loss of License Insurance for Pilots".
+34. [our-services] list "Fishing on Your Own" / "Fishing with a Guide" / "Fishing for You" vs card labels "Fishing On Your Own" / "Fishing With A Guide" / "Fishing For You".
+35. Quote forms, capitalisation of options and questions: "Less Than One Year" / "Less Than Two Years" (BOE and Buy/Sell forms) vs "Less than one year" / "Less than two years" (other four); "Does Your Client Have Existing Coverage?" (title case) beside "Is your client self-employed?" (sentence case); "Tobacco Use (Any Nicotine Product)" vs "Tobacco Use (All Nicotine Products)".
+36. Quote forms: BOE/Buy-Sell end "I understand this is only a preliminary quote request and approvals may vary during underwriting" (no period) while the other four end "...approval may change during underwriting." (period, different wording). Also "Client's First and Last Name" vs "Client First/ Last Name".
+
+C. FORM LABELS / VALUES THAT LOOK WRONG
+
+37. [copy-of-long-term-disability-quote-re-2] benefit period option "2 Year" -- sibling is "1 Year"; the LTD form uses "2 Years". Not fixed because it is also the submitted field value.
+38. [copy-of-business-overhead-quote-request] option value "48  Months" has a double space (displays as "48 Months").
+39. [long-term-disability-quote-request] option values "30 Days " and "60 Days ", [copy-of-long-term-disability-quote-re-2] "0/7 Days " and "0/14 Days " carry a trailing space.
+40. [copy-of-long-term-disability-quote-re] (Key Person form) question "Desired Benefit Period" offers only "Lump Sum" and "Combo (Lump Sum and Monthly Benefit)" -- these are payout types, not periods (the Buy/Sell form calls the same thing "Desired Benefit Payout").
+41. [copy-of-business-overhead-quote-request] "Existing DBO Coverage" -- "DBO" is never spelled out (Disability Buy-Out); the glossary uses "Disability Buyout Insurance".
+42. [business-overhead-expense-quote, copy-of-business-overhead-quote-request] "If your client is self employed? How long?" -- follows the question "Is your client a business owner?", not a self-employed question (only the stray "?" was fixed).
+43. [our-services] "Advisor <---> Advisor", "Advisor <---> Specialist", "Specialist <---> Specialist" -- arrows typed as "<--->"; they sit under the labels "Wholesale", "Specialist Closes", "Specialist Opens & Closes" and appear to mean "who opens / who closes".
+
+D. STRUCTURE, LEFTOVERS AND DUPLICATES
+
+44. [business-disability-insurance, disability-insurance-carriers, disability-insurance-markets, disability-insurance-resources, individual-disability-insurance, specialized-disability-insurance-solutions] contact block "Like what you see? Get in touch to learn more." with fields First Name / Last Name / Email / Message / Send -- Wix template default text.
+45. [*] header menu item "More..." -- Wix menu-overflow label, not real copy.
+46. [our-services] image alt "Image by Loov 12" -- stock-photo credit left as alt text (other alts: "Fishing", "Fishing Bait").
+47. [our-services] "Why Choose Us?" is followed by a single bullet ("Expertise at Every Level: ...") -- list looks unfinished.
+48. Page titles cut off with an ellipsis: [copy-of-long-term-disability-quote-re-2] "Short Term Disability Quote Re... | Source Brokerage", [copy-of-long-term-disability-quote-re] "Key Person Quote Re... | Source Brokerage", [individual-disability-insurance] "Individual Disability Insurance... | Source Brokerage".
+49. Leftover "copy-of" slugs that no longer match their content: copy-of-business-overhead-quote-request = Buy/Sell form; copy-of-long-term-disability-quote-re = Key Person form; copy-of-long-term-disability-quote-re-1 = Loan form; copy-of-long-term-disability-quote-re-2 = Short Term form. Also "contact-10" for the Contact page.
+50. Pages with an empty meta description: contact-10, our-services, quotes, and the four "copy-of" quote forms.
+51. [index] vs [our-services] -- the whole "WHO WE ARE / WHAT SETS US APART / OUR SERVICES" block is duplicated on both pages (with the small wording differences in items 9-11). [index] also has the heading "OUR SERVICES" twice in a row (H2 then H6).
+52. [disability-insurance-learning-center] vs [disability-insurance-resources] -- two different pages both present themselves as the Learning Center ("Explore the Disability Insurance Learning Center" / "Welcome to the Disability Insurance Learning Center"). The first repeats its own invitation twice ("Explore the Disability Insurance Learning Center" and "Explore our Disability Insurance Learning Center", each with the same button).
+53. [disability-insurance-learning-center] the "Why Disability Insurance Matters" and "How Disability Insurance Works" sections are each one H3 heading containing the title and both paragraphs (heading and body text share one heading tag).
+54. [disability-insurance-learning-center] "select a topic below to get started." -- no topics follow on this page, only a button.
+55. [disability-insurance-glossary] letter headings: there is no "B", "L" or "O" heading -- "Benefit Amount ... Buy-Sell Disability Insurance" sit under "A", "Occupational Class / Own-Occupation" under "N", and the L terms under "K". "Loan Protection Disability Insurance" is styled as a letter heading (H1) and "Income Protection" as body text, instead of term headings like their siblings.
+56. [disability-insurance-glossary] entries are inconsistent in form: most start with a fragment ("A policy provision that..."), some restate the term ("A Recurrent Disability is...", "An Automatic Increase Benefit is...").
+57. [disability-insurance-glossary] vs [disability-insurance-underwriting] -- "Attending Physician Statement (APS)", "Rating", "Exclusion", "Occupational Class", "Participation Limit(s)" are defined on both pages with different wording.
+58. [disability-insurance-markets] source order: the paragraphs for Executives and Government employees come before the headings "Executives & High-Income Professionals" / "Government & Public Employees". Same on [specialized-disability-insurance-solutions], where "Need Help With a Case?" precedes the headings "Disability Insurance for Retirement Savings (DIRS)", "Difficult-to-Place Disability Insurance", "Disability Insurance for Athletes" and their three paragraphs come earlier still. Probably visual layout only, but reading order/screen readers get it scrambled.
+59. [disability-insurance-carriers] the only text is "Our Carriers"; the carrier logos have no text or alt names.
+60. [business-disability-insurance] "product availability may vary based on multiple underwriting factors." vs sibling hubs "may vary based on occupation, income, medical history, and other underwriting factors." -- looks like a placeholder phrase.
+61. [disability-insurance-for-pilots] and [disability-insurance-for-retirement-savings] have three FAQ entries; every other article has four (five on a few). [disability-insurance-for-executives] last FAQ answer is noticeably short: "There is no single solution appropriate for every executive. Existing Group LTD should first be evaluated for potential gaps."
+62. [disability-insurance-for-medical-dental-residents] FAQ "What type of Disability Insurance should residents consider?" has two answer paragraphs; all other FAQ answers are one.
+63. FAQ question headings are H1 on most pages but the last one or two are H2 on some: [long-term-disability-insurance] "Can disability coverage increase as someone's income grows?", [short-term-disability-insurance] "Is Short-Term Disability Insurance available outside of an employer?", [own-occupation-disability-insurance] "Is Own-Occupation coverage only important for physicians and dentists?", [individual-disability-insurance-vs-group-ltd] "Are disability insurance benefits taxable?". Most articles also use many H1 headings per page.
+64. [contact-10] the hours and labels are separate blocks in the order "Mon - Fri / Saturday / Sunday / 9:00 am – 6:00 pm est. / Closed / Closed"; the phone number "888-543-3634" appears under "Emails:" in source order; footer writes the same number "888.543.3634".
+
+E. POSSIBLE ERRORS OF FACT / CONTENT TO CONFIRM
+
+65. [index] "a leading resource for disability income insurance and education in North America" vs "supported insurance agents and financial professionals nationwide" -- North America vs nationwide.
+66. [index] testimonial names "Christa, Lauren, Denise, and Drew"; [contact-10] lists drew@, lauren@, keith@, lisa@ -- no Christa or Denise, and Lisa is not in the testimonial. Confirm the staff list is current.
+67. [cost-of-disability-insurance] "A good baseline to take into account is 2-5% of a client's annual income." -- a specific figure; confirm it is the one intended (and note the page otherwise speaks of "the insured", here "a client").
+68. [key-person-disability-insurance] "Typically, Key Person coverage is not available to owners exceeding 50% ownership." -- specific rule stated right after "Yes. An owner or partner may be considered a key person"; confirm.
+69. [disability-insurance-for-government-employees] "60% of income for certain state employees / 40% of income for certain federal employees" and the FERS figures ("60% of high-3 average salary ... After the first 12 months ... 40%") -- specific numbers; confirm they are current.
+70. [gsi-disability-insurance] "Premium can be paid for by the employer or individual." -- "Premium" singular, and "paid for by".

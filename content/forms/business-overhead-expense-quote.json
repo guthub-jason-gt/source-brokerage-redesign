@@ -1,0 +1,211 @@
+{
+  "slug": "business-overhead-expense-quote",
+  "title": "Business Overhead Expense",
+  "title_raw": "Business Overhead Expense",
+  "form_aria_label": "Business Overhead Expense",
+  "page_title_tag": "Business Overhead Expense Quote | Source Brokerage",
+  "page_headings": [],
+  "intro_text": [],
+  "submit_label": "Submit",
+  "success_message": "Thanks, we received your submission.",
+  "success_action": "THANK_YOU_MESSAGE",
+  "success_message_seconds": 8,
+  "hidden_fields": [],
+  "conditional_rules": 0,
+  "deleted_fields_in_definition": [],
+  "fields": [
+    {
+      "kind": "text",
+      "label": "Agent First/Last Name",
+      "required": true,
+      "name": "agent_first_last_name",
+      "wix_target": "agent_first_last_name"
+    },
+    {
+      "kind": "email",
+      "label": "Agents Email",
+      "required": true,
+      "name": "agents_email",
+      "wix_target": "agents_email"
+    },
+    {
+      "kind": "tel",
+      "label": "Agents Phone Number",
+      "required": true,
+      "name": "agents_phone_number",
+      "wix_target": "agents_phone_number"
+    },
+    {
+      "kind": "text",
+      "label": "Client's First and Last Name",
+      "required": true,
+      "name": "clients_first_and_last_name",
+      "wix_target": "clients_first_and_last_name"
+    },
+    {
+      "kind": "date",
+      "label": "Client's Date of Birth",
+      "required": true,
+      "name": "clients_date_of_birth",
+      "parts": [
+        "Month",
+        "Day",
+        "Year"
+      ],
+      "month_options": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December"
+      ],
+      "note": "Month is a dropdown; its options are not in the static HTML, so January..December is assumed.",
+      "wix_target": "clients_dob"
+    },
+    {
+      "kind": "radio_group",
+      "label": "Client's Sex",
+      "required": true,
+      "name": "clients_sex",
+      "options": [
+        "Male",
+        "Female"
+      ],
+      "wix_target": "clients_sex"
+    },
+    {
+      "kind": "radio_group",
+      "label": "Tobacco Use (Any Nicotine Product)",
+      "required": true,
+      "name": "tobacco_use_any_nicotine_product",
+      "options": [
+        "Yes",
+        "No",
+        "Quit within 12 months"
+      ],
+      "wix_target": "tobacco_use_any_nicotine_product"
+    },
+    {
+      "kind": "text",
+      "label": "Client's State of Residence",
+      "required": true,
+      "name": "clients_state_of_residence",
+      "wix_target": "clients_state_of_residence"
+    },
+    {
+      "kind": "text",
+      "label": "Client's Occupation",
+      "required": true,
+      "name": "clients_occupation",
+      "wix_target": "clients_occuaption"
+    },
+    {
+      "kind": "textarea",
+      "label": "Client's Occupational Duties",
+      "required": true,
+      "name": "clients_occupational_duties",
+      "wix_target": "clients_occupational_duties"
+    },
+    {
+      "kind": "text",
+      "label": "Client's Annual Income",
+      "required": true,
+      "name": "clients_annual_income",
+      "wix_target": "clients_annual_income"
+    },
+    {
+      "kind": "radio_group",
+      "label": "Is your client a business owner?",
+      "required": true,
+      "name": "is_your_client_a_business_owner",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "wix_target": "is_your_client_a_business_owner"
+    },
+    {
+      "kind": "radio_group",
+      "label": "If your client is self employed? How long?",
+      "required": false,
+      "name": "if_your_client_is_self_employed_how_long",
+      "options": [
+        "Less Than One Year",
+        "Less Than Two Years",
+        "2+ Years"
+      ],
+      "wix_target": "if_your_client_is_self_employed_how_long",
+      "label_raw": "If your client is self employed?  How long?"
+    },
+    {
+      "kind": "text",
+      "label": "Existing BOE Coverage",
+      "required": false,
+      "name": "existing_boe_coverage",
+      "wix_target": "desired_benefit_amount"
+    },
+    {
+      "kind": "text",
+      "label": "Client's Monthly Overhead Expenses",
+      "required": true,
+      "name": "clients_monthly_overhead_expenses",
+      "wix_target": "clients_monthly_business_overhead_expenses"
+    },
+    {
+      "kind": "text",
+      "label": "Desired Monthly Benefit Amount",
+      "required": true,
+      "name": "desired_monthly_benefit_amount",
+      "wix_target": "existing_dbo_coverage"
+    },
+    {
+      "kind": "checkbox_group",
+      "label": "Desired Elimination Period",
+      "required": true,
+      "name": "desired_elimination_period",
+      "options": [
+        "30 Days",
+        "60 Days",
+        "90 Days",
+        "180 Days",
+        "365 Days"
+      ],
+      "single_choice_likely": true,
+      "note": "Original uses checkboxes (multi-select) for what is logically a single choice (the same question is a radio group on another quote form).",
+      "wix_target": "desired_elimination_period"
+    },
+    {
+      "kind": "radio_group",
+      "label": "Desired Benefit Period",
+      "required": true,
+      "name": "desired_benefit_period",
+      "options": [
+        "12 Months",
+        "18 Months",
+        "24 Months"
+      ],
+      "wix_target": "desired_benefit_period"
+    },
+    {
+      "kind": "textarea",
+      "label": "Please list any medical impairments/concerns (please include medications, dates, and the client's build)",
+      "required": true,
+      "name": "please_list_any_medical_impairments_concerns_please_include",
+      "wix_target": "please_list_any_medical_impairments_concerns_please_include_medi"
+    },
+    {
+      "kind": "consent",
+      "label": "I understand this is only a preliminary quote request and approvals may vary during underwriting",
+      "required": true,
+      "name": "i_understand_this_is_only_a_preliminary_quote_request_and_ap",
+      "wix_target": "form_field_1760"
+    }
+  ]
+}

@@ -1,0 +1,385 @@
+{
+ "head": {
+  "title": "Disability Insurance Markets | Source Brokerage",
+  "desc": "Explore disability insurance for physicians, dentists, residents, business owners, executives, government employees, and skilled trades.",
+  "ogimg": ""
+ },
+ "header": [
+  {
+   "t": "linkopen",
+   "href": "https://www.sourcebrokerage.com"
+  },
+  {
+   "t": "img",
+   "src": "https://static.wixstatic.com/media/1c1eb5_c603470a6e624f599982234cb08c4fd6~mv2.png",
+   "alt": "",
+   "w": "209",
+   "h": "209"
+  },
+  {
+   "t": "linkclose"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<a href=\"https://www.sourcebrokerage.com\">About Us</a>",
+    "<a href=\"https://www.sourcebrokerage.com/our-services\">Our Services</a>",
+    "<a href=\"https://www.sourcebrokerage.com/disability-insurance-learning-center\">Learning Center</a>",
+    "<a href=\"https://www.sourcebrokerage.com/disability-insurance-carriers\">Our Carriers</a>",
+    "<a href=\"https://www.sourcebrokerage.com/quotes\">Quotes</a>",
+    "<a href=\"https://www.sourcebrokerage.com\">Testimonials</a>",
+    "<a href=\"https://www.sourcebrokerage.com/contact-10\">Contact</a>",
+    "More..."
+   ]
+  }
+ ],
+ "main": [
+  {
+   "t": "section",
+   "id": "comp-msxidwui"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/disability-insurance-resources",
+   "text": "Learning Center",
+   "target": "_self"
+  },
+  {
+   "t": "h1",
+   "html": "Disability Insurance Markets",
+   "text": "Disability Insurance Markets",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Different occupations, income structures, and planning objectives can require different approaches to disability insurance. Understanding how a client's profession, earnings, existing benefits, and financial responsibilities affect their coverage needs is an important part of disability insurance planning.",
+   "text": "Different occupations, income structures, and planning objectives can require different approaches to disability insurance. Understanding how a client's profession, earnings, existing benefits, and financial responsibilities affect their coverage needs is an important part of disability insurance planning.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Explore disability insurance considerations for medical professionals, residents and fellows, business owners, executives, government employees, skilled trades, and other commonly served markets.",
+   "text": "Explore disability insurance considerations for medical professionals, residents and fellows, business owners, executives, government employees, skilled trades, and other commonly served markets.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "section",
+   "id": "comp-msxidwun"
+  },
+  {
+   "t": "h2",
+   "html": "<strong>Choose a Topic to Explore</strong>",
+   "text": "Choose a Topic to Explore",
+   "cls": "font_2 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Physicians &amp; Dentists</strong>",
+   "text": "Physicians & Dentists",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Physicians and dentists can have unique disability insurance needs due to specialized occupational duties, significant earned income, and potential practice ownership. Explore important considerations including Own-Occupation coverage, specialty definitions, existing employer benefits, and business disability insurance planning.",
+   "text": "Physicians and dentists can have unique disability insurance needs due to specialized occupational duties, significant earned income, and potential practice ownership. Explore important considerations including Own-Occupation coverage, specialty definitions, existing employer benefits, and business disability insurance planning.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/disability-insurance-for-doctors-dentists",
+   "text": "Learn More",
+   "target": "_self"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Medical &amp; Dental Residents</strong>",
+   "text": "Medical & Dental Residents",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Residents and fellows often have future earning potential significantly greater than their current training income. Learn about disability insurance considerations during training, including resident issue limits, Own-Occupation coverage, future increase options, and planning for the transition into professional practice.",
+   "text": "Residents and fellows often have future earning potential significantly greater than their current training income. Learn about disability insurance considerations during training, including resident issue limits, Own-Occupation coverage, future increase options, and planning for the transition into professional practice.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/disability-insurance-for-medical-dental-residents",
+   "text": "Learn More",
+   "target": "_self"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Business Owners</strong>",
+   "text": "Business Owners",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Business owners may need to protect both their personal income and the financial interests of their business. Explore Individual Disability Insurance alongside business planning solutions such as Business Overhead Expense, Buy-Sell, Key Person, and Loan Protection Disability Insurance.",
+   "text": "Business owners may need to protect both their personal income and the financial interests of their business. Explore Individual Disability Insurance alongside business planning solutions such as Business Overhead Expense, Buy-Sell, Key Person, and Loan Protection Disability Insurance.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/disability-insurance-for-business-owners",
+   "text": "Learn More",
+   "target": "_self"
+  },
+  {
+   "t": "p",
+   "html": "Executives and highly compensated professionals may face income protection gaps due to Group LTD maximums, bonuses, commissions, and other forms of compensation. Learn how Individual DI, GSI, and Excess or High-Limit Disability Insurance can help address these needs.",
+   "text": "Executives and highly compensated professionals may face income protection gaps due to Group LTD maximums, bonuses, commissions, and other forms of compensation. Learn how Individual DI, GSI, and Excess or High-Limit Disability Insurance can help address these needs.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/disability-insurance-for-executives",
+   "text": "Learn More",
+   "target": "_self"
+  },
+  {
+   "t": "p",
+   "html": "Government and public-sector employees may have employer-provided disability, retirement, or other benefits that affect their need for additional coverage. Learn how existing benefits, income, occupation, and benefit coordination can influence an Individual Disability Insurance strategy.",
+   "text": "Government and public-sector employees may have employer-provided disability, retirement, or other benefits that affect their need for additional coverage. Learn how existing benefits, income, occupation, and benefit coordination can influence an Individual Disability Insurance strategy.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/disability-insurance-for-government-employees",
+   "text": "Learn More",
+   "target": "_self"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Executives &amp; High-Income Professionals</strong>",
+   "text": "Executives & High-Income Professionals",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Government &amp; Public Employees</strong>",
+   "text": "Government & Public Employees",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Blue-Collar &amp; Skilled Trades</strong>",
+   "text": "Blue-Collar & Skilled Trades",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Skilled trades and physically demanding occupations can present different disability insurance considerations than professional or office-based occupations. Explore how occupational duties, physical requirements, income, and available benefit structures can influence disability insurance options.",
+   "text": "Skilled trades and physically demanding occupations can present different disability insurance considerations than professional or office-based occupations. Explore how occupational duties, physical requirements, income, and available benefit structures can influence disability insurance options.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/disability-insurance-for-blue-collar-workers",
+   "text": "Learn More",
+   "target": "_self"
+  },
+  {
+   "t": "section",
+   "id": "comp-msxidwv3"
+  },
+  {
+   "t": "h2",
+   "html": "Contact",
+   "text": "Contact",
+   "cls": "font_2 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Like what you see? Get in touch to learn more.",
+   "text": "Like what you see? Get in touch to learn more.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "form",
+   "fields": [
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "First Name",
+     "for": "input_comp-msxidwv84",
+     "id": null,
+     "value": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": "first-name",
+     "placeholder": "",
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": "input_comp-msxidwv84",
+     "value": ""
+    },
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Last Name",
+     "for": "input_comp-msxidwv95",
+     "id": null,
+     "value": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": "last-name",
+     "placeholder": "",
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": "input_comp-msxidwv95",
+     "value": ""
+    },
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Email",
+     "for": "input_comp-msxidwva2",
+     "id": null,
+     "value": null
+    },
+    {
+     "tag": "input",
+     "type": "email",
+     "name": "email",
+     "placeholder": "",
+     "required": true,
+     "text": "",
+     "for": null,
+     "id": "input_comp-msxidwva2",
+     "value": ""
+    },
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Message",
+     "for": "textarea_comp-msxidwvb",
+     "id": null,
+     "value": null
+    },
+    {
+     "tag": "textarea",
+     "type": null,
+     "name": null,
+     "placeholder": "",
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": "textarea_comp-msxidwvb",
+     "value": null
+    },
+    {
+     "tag": "button",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Send",
+     "for": null,
+     "id": null,
+     "value": null
+    }
+   ],
+   "text": "First Name | Last Name | Email | Message | Send | Thanks for submitting!"
+  }
+ ],
+ "footer": [
+  {
+   "t": "h2",
+   "html": "<strong>CONTACT US</strong>",
+   "text": "CONTACT US",
+   "cls": "font_2 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "CONTACT",
+   "text": "CONTACT",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "LOCATION",
+   "text": "LOCATION",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "OPENING HOURS",
+   "text": "OPENING HOURS",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Email: <a href=\"mailto:quotes@sourcebrokerage.com\">quotes@sourcebrokerage.com</a><br> Phone: 888.543.3634<br>",
+   "text": "Email: quotes@sourcebrokerage.com Phone: 888.543.3634",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "13650 Fiddlesticks Blvd. #202-177, Fort Myers, FL 33912",
+   "text": "13650 Fiddlesticks Blvd. #202-177, Fort Myers, FL 33912",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Mon - Fri: 9am - 6pm est.",
+   "text": "Mon - Fri: 9am - 6pm est.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Saturday: Closed",
+   "text": "Saturday: Closed",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Sunday: Closed",
+   "text": "Sunday: Closed",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "mailto:keith@sourcebrokerage.com?subject=Athlete%20Coverage%20Interest",
+   "text": "Let's Talk",
+   "target": "_self"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/disability-insurance-markets",
+   "text": "Back to Top",
+   "target": "_self"
+  },
+  {
+   "t": "p",
+   "html": "© 2026 Source Brokerage, LLC. All Rights Reserved.",
+   "text": "© 2026 Source Brokerage, LLC. All Rights Reserved.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Source Brokerage, LLC of Fort Myers, Florida, founded in 1992, is independently owned and operated and is not affiliated with the Indianapolis-based Source Brokerage acquired by Simplicity Group",
+   "text": "Source Brokerage, LLC of Fort Myers, Florida, founded in 1992, is independently owned and operated and is not affiliated with the Indianapolis-based Source Brokerage acquired by Simplicity Group",
+   "cls": "font_8 wixui-rich-text__text"
+  }
+ ]
+}

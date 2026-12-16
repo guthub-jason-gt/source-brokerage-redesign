@@ -1,0 +1,124 @@
+VERIFY-NOTES  -  tools/verify.py
+================================
+
+RUN
+  .venv/bin/python tools/verify.py                 all 43 pages of ./site
+  .venv/bin/python tools/verify.py quotes index    only these slugs ("index" or "home" = home page)
+  .venv/bin/python tools/verify.py --site DIR      check another build directory
+  -q  hide warnings      -v  do not truncate long warning lists
+Takes about 1-2 seconds. Needs only bs4 + lxml (project venv).
+Output: one PASS/FAIL line per page with counts, indented FAIL / warn lines,
+SITE lines for site-wide checks, then "VERIFY: X/43 pages pass".
+Exit status 1 if any page fails or a site-level check fails, else 0.
+A page FAILS only on "FAIL" lines; "warn" lines never fail a page.
+
+WHAT EACH CHECK MEANS   (numbers appear in brackets in the output)
+ 1 file     site/index.html or site/<slug>.html exists.
+ 2 wording  Every visible text block of the original <main> AND of the original
+            site footer must be present in the new page's <main> or <footer>.
+            Blocks come from the script's own walk of original/html (headings,
+            paragraphs, list items, link/button labels, form labels, option
+            labels, placeholders), cross-checked against original/json.
+            Comparison ignores: letter case, all spacing, zero-width chars,
+            nbsp, curly vs straight quotes, dash variants, required-field "*".
+            A block must start and end on a word boundary, and each stretch of
+            new text can satisfy only one original block, so text that was
+            there twice ("Closed", "Yes", "No") must be there twice.
+            "MISSING" = not there (the hint shows where the new text stops
+            agreeing). "appears fewer times" = there, but not often enough.
+   order    warn only: blocks whose relative order changed. A block that also
+            appears in a table of contents is matched to the copy that keeps
+            the order when possible.
+ 3 typo     content/typo-fixes.json fixes are applied to the ORIGINAL text
+            first. "fixes N" on the page line = number applied. If the new page
+            still has the uncorrected wording that is a warning, not a failure.
+            Warns about a page-specific fix whose "from" text is not on the page.
+ 4 extra    warn only: sentences of 6+ words in the new <main> that are nowhere
+            in the original page (header, main, footer, title, description).
+ 5 menu     Each <nav> in <header> (or the header itself if there is no <nav>)
+            must hold exactly: About Us > home, Our Services, Learning Center,
+            Our Carriers, Quotes, Testimonials > home (anchor allowed),
+            Contact > contact-10, in that order. Ignored there: links with no
+            text, tel:/mailto:, and a brand/skip link that points home or to an
+            in-page anchor. The original header (original/json/index.json)
+            matches this list exactly, plus Wix's own "More..." overflow item.
+ 6 links    Every link in the original <main> (internal slug, mailto, tel,
+            external URL) must exist in the new <main>/<footer> with the same
+            destination; internal ones are compared by slug, tel: by digits,
+            external by host+path (www. and trailing slash ignored).
+            Also FAIL: an internal href that resolves to no file in the site
+            (exact letter case, because GitHub Pages is case-sensitive), a
+            root-absolute href or asset path ("/x" breaks on a sub-path), any
+            href/src/canonical/form action still on sourcebrokerage.com,
+            wixstatic.com or parastorage.com.
+   assets   img src/srcset, source, script, stylesheet, icon, video poster and
+            url() references (inline, <style>, and inside local CSS files) that
+            are relative must exist on disk.
+            warn only: a link kept but under a different label; a mailto whose
+            subject changed; an original footer link that is gone; an in-page
+            #anchor with no matching id.
+ 7 social   The Wix template icons (facebook/twitter/instagram.com/wix,
+            linkedin.com/company/wix-com) are never asked for.
+ 8 noindex  <meta name="robots"> containing noindex and nofollow on every page;
+            site/robots.txt with "User-agent: *" and "Disallow: /" (SITE line).
+ 9 head     <title> and meta description equal the original (description only
+            when the original had one); <html lang>. warn: not exactly one
+            <h1>, <img> without alt, a description where the original had none.
+10 forms    For each original form, one new form in <main> must contain every
+            original label, option label and button label (counted, so three
+            "Yes" options need three). A field required in the original must be
+            required now: FAIL if its control is found and is not required;
+            warn if only an asterisk/class marks it or it cannot be located.
+            A <fieldset data-required> or aria-required counts as required.
+
+KNOWN LIMITATIONS
+ - Static HTML only. Nothing is rendered, so CSS-hidden text counts as present
+   and JavaScript validation is not seen (data-required is taken on trust).
+ - Because spacing and case are ignored, a missing space between two words, or
+   a change of capitalisation, is not detected. Case-only or spacing-only typo
+   fixes therefore cannot be verified either way.
+ - Images are not matched to the originals (only "file exists" and "has alt").
+   Alt text and aria-labels are not treated as wording.
+ - External links are not fetched; nothing is checked against the live site.
+ - Text that is new but shorter than 6 words (labels, numbers, "On this page")
+   is not reported by check 4.
+ - The Month drop-down options are not in the captured Wix HTML, so month
+   names in the new form are neither required nor flagged.
+ - "Thanks for submitting!" (hidden success message of the small contact form)
+   is allowed but not required.
+ - Link labels: a link is "present" if the destination exists anywhere in
+   main/footer; the label mismatch is only a warning.
+ - With a slug list, "X/N" counts only the pages named.
+
+ODD THINGS IN THE ORIGINALS
+ - No meta description on 7 pages: contact-10, our-services, quotes,
+   copy-of-business-overhead-quote-request, copy-of-long-term-disability-quote-re,
+   -re-1 and -re-2. (No empty titles.)
+ - Truncated titles: "Key Person Quote Re... | Source Brokerage",
+   "Short Term Disability Quote Re... | Source Brokerage",
+   "Individual Disability Insurance... | Source Brokerage".
+   Title typos: a stray "l" in "...Government Employees l | ..." and a double
+   space in "...Blue-Collar Workers  | ..." (both listed in typo-fixes.json).
+ - Five quote-form pages live on leftover "copy-of-..." slugs whose names do
+   not say what they are (Key Person, Loan DI, Short Term, Buy/Sell). The six
+   quote forms are near copies of each other; no two pages are identical.
+ - The footer "Let's Talk" button on all 43 pages is
+   mailto:keith@sourcebrokerage.com?subject=Athlete Coverage Interest
+   (a subject line left over from the athletes page).
+ - The footer "Back to Top" link points at the page's own URL, not an anchor.
+ - Menu item "Testimonials" links to the plain home URL, same as "About Us".
+ - Wix template social icons (links to Wix's own accounts) on 6 pages:
+   business-disability-insurance, disability-insurance-carriers, -markets,
+   -resources, individual-disability-insurance,
+   specialized-disability-insurance-solutions.
+ - Headings: article pages use 7 to 18 <h1> each; the home page has none.
+ - Home page carries invisible Wix anchor labels "Testimonials" and
+   "Contact Us" and an empty slider link "./#comp-j6th1bvc"; all are skipped,
+   as are "top of page" / "bottom of page" on every page.
+ - Athletes page: the "Loss of Value ..." cards are visibility:hidden in the
+   raw HTML (shown by Wix script). They ARE treated as required wording.
+ - Quote forms: choice groups such as "Client's Sex" are checkboxes with an
+   asterisk but no required attribute; date boxes show "Day"/"Year" as label
+   and as placeholder (counted once). Small contact form: only Email required.
+ - No broken internal links were found in the originals: every internal link
+   in a <main> goes to one of the 43 captured pages.

@@ -1,0 +1,1347 @@
+{
+ "forwarded": [
+  {
+   "old": "/copy-of-buy-sell-quote-request",
+   "status": "301",
+   "to": "/business-overhead-expense-quote",
+   "sources": [
+    "archive",
+    "pattern"
+   ]
+  },
+  {
+   "old": "/copy-of-client-quote",
+   "status": "301",
+   "to": "/long-term-disability-quote-request",
+   "sources": [
+    "archive",
+    "pattern"
+   ]
+  },
+  {
+   "old": "/general-5",
+   "status": "301",
+   "to": "/disability-insurance-learning-center",
+   "sources": [
+    "archive",
+    "pattern"
+   ]
+  },
+  {
+   "old": "/services-2",
+   "status": "301",
+   "to": "/disability-insurance-carriers",
+   "sources": [
+    "archive",
+    "pattern"
+   ]
+  },
+  {
+   "old": "/services-4",
+   "status": "301",
+   "to": "/disability-insurance-for-athletes",
+   "sources": [
+    "archive",
+    "pattern"
+   ]
+  },
+  {
+   "old": "/home",
+   "status": "200 (same as home page)",
+   "to": "/",
+   "sources": [
+    "pattern"
+   ]
+  }
+ ],
+ "live_not_in_sitemap": [],
+ "dead": [
+  {
+   "old": "/about",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/about-1",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/about-2",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/about-3",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/about-4",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/about-us",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/athletes",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/blank",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/blank-1",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/blank-10",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/blank-2",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/blank-3",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/blank-4",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/blank-5",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/blank-6",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/blank-7",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/blank-8",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/blank-9",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/blog",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/business-disability",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/business-overhead-expense",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/buy-sell",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/carrier-menu",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "archive",
+    "pattern"
+   ]
+  },
+  {
+   "old": "/carriers",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/carriers-1",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/carriers-2",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/carriers-3",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/contact",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/contact-1",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/contact-11",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/contact-12",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/contact-2",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/contact-3",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/contact-4",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/contact-5",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/contact-6",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/contact-7",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/contact-8",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/contact-9",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/contact-us",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "archive",
+    "pattern"
+   ]
+  },
+  {
+   "old": "/content/glicMainPage.asp",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "archive"
+   ]
+  },
+  {
+   "old": "/copy-of-contact",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/copy-of-contact-1",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/copy-of-contact-2",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/copy-of-contact-3",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/copy-of-contact-4",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/copy-of-general",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/copy-of-general-1",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/copy-of-general-2",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/copy-of-general-3",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/copy-of-general-4",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/copy-of-general-5",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/copy-of-general-6",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/copy-of-quotes",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "archive",
+    "pattern"
+   ]
+  },
+  {
+   "old": "/copy-of-quotes-1",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/copy-of-quotes-2",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/copy-of-quotes-3",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/copy-of-quotes-4",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/copy-of-services",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/copy-of-services-1",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/copy-of-services-2",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/copy-of-services-3",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/copy-of-services-4",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/copy-of-services-5",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/copy-of-services-6",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/default.asp",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/dentists",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/disability-insurance",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/disability/Mozilla/5.0",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "archive"
+   ]
+  },
+  {
+   "old": "/disability/Netscape6/6.0",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "archive"
+   ]
+  },
+  {
+   "old": "/disability/exitpopup.asp",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "archive"
+   ]
+  },
+  {
+   "old": "/disability/index.asp",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "archive"
+   ]
+  },
+  {
+   "old": "/disclaimer",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/doctors",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/dreamsite/SourceBrokerage/Adpage.asp",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "archive"
+   ]
+  },
+  {
+   "old": "/dreamsite/SourceBrokerage/GLICagents.asp",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "archive"
+   ]
+  },
+  {
+   "old": "/dreamsite/SourceBrokerage/HomeBar2.htm",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "archive"
+   ]
+  },
+  {
+   "old": "/dreamsite/SourceBrokerage/MainPage.asp",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "archive"
+   ]
+  },
+  {
+   "old": "/dreamsite/SourceBrokerage/Navbar.asp",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "archive"
+   ]
+  },
+  {
+   "old": "/dreamsite/SourceBrokerage/NavbarIMMS.asp",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "archive"
+   ]
+  },
+  {
+   "old": "/dreamsite/SourceBrokerage/PageTop2.htm",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "archive"
+   ]
+  },
+  {
+   "old": "/dreamsite/SourceBrokerage/default.asp",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "archive"
+   ]
+  },
+  {
+   "old": "/dreamsite/SourceBrokerage/defaultdisability.asp",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "archive"
+   ]
+  },
+  {
+   "old": "/executives",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/faq",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/general",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/general-1",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/general-10",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/general-2",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/general-3",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/general-4",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/general-6",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/general-7",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/general-8",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/general-9",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/general-clean",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "archive",
+    "pattern"
+   ]
+  },
+  {
+   "old": "/general-clean-1",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "archive",
+    "pattern"
+   ]
+  },
+  {
+   "old": "/general-clean-2",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/get-a-quote",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/glic",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "archive"
+   ]
+  },
+  {
+   "old": "/glic/exitpopup.asp",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "archive"
+   ]
+  },
+  {
+   "old": "/glossary",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/index.asp",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/index.html",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/individual-disability",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/key-person",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/learning-center",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/long-term-disability",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/markets",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/new-page",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/new-page-1",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/new-page-2",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/new-page-3",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/new-page-4",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/new-page-5",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/new-page-6",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/our-carriers",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/our-team",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/page",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/page-1",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/page-2",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/page-3",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/page-4",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/page-5",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/page-6",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/physicians",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/pilots",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/privacy-policy",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/quote",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/quotes-1",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/quotes-2",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/quotes-3",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/quotes-4",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/request-a-quote",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/resources",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/services",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/services-1",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/services-10",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/services-11",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/services-12",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/services-13",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/services-14",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/services-3",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/services-5",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/services-6",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/services-7",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/services-8",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/services-9",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/short-term-disability",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/siteBackHtml",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "archive"
+   ]
+  },
+  {
+   "old": "/streamlined-program",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "archive",
+    "pattern"
+   ]
+  },
+  {
+   "old": "/team",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/team-1",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/team-2",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/team-3",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/team-4",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/terms",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/testimonials",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  },
+  {
+   "old": "/the-team",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "archive",
+    "pattern"
+   ]
+  },
+  {
+   "old": "/underwriting",
+   "status": "404",
+   "to": "",
+   "sources": [
+    "pattern"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,379 @@
+{
+ "head": {
+  "title": "Disability Insurance Resources & Education | Source Brokerage",
+  "desc": "Explore educational resources covering Individual and Business Disability Insurance, specialized solutions, DI markets, underwriting, and insurance terminology.",
+  "ogimg": ""
+ },
+ "header": [
+  {
+   "t": "linkopen",
+   "href": "https://www.sourcebrokerage.com"
+  },
+  {
+   "t": "img",
+   "src": "https://static.wixstatic.com/media/1c1eb5_c603470a6e624f599982234cb08c4fd6~mv2.png",
+   "alt": "",
+   "w": "209",
+   "h": "209"
+  },
+  {
+   "t": "linkclose"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<a href=\"https://www.sourcebrokerage.com\">About Us</a>",
+    "<a href=\"https://www.sourcebrokerage.com/our-services\">Our Services</a>",
+    "<a href=\"https://www.sourcebrokerage.com/disability-insurance-learning-center\">Learning Center</a>",
+    "<a href=\"https://www.sourcebrokerage.com/disability-insurance-carriers\">Our Carriers</a>",
+    "<a href=\"https://www.sourcebrokerage.com/quotes\">Quotes</a>",
+    "<a href=\"https://www.sourcebrokerage.com\">Testimonials</a>",
+    "<a href=\"https://www.sourcebrokerage.com/contact-10\">Contact</a>",
+    "More..."
+   ]
+  }
+ ],
+ "main": [
+  {
+   "t": "section",
+   "id": "comp-msp05w59"
+  },
+  {
+   "t": "h1",
+   "html": "Welcome to the Disability Insurance Learning Center",
+   "text": "Welcome to the Disability Insurance Learning Center",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Our Disability Insurance Learning Center was created to provide financial advisors and insurance professionals with practical disability insurance education, planning strategies, product information, and real-world insights.",
+   "text": "Our Disability Insurance Learning Center was created to provide financial advisors and insurance professionals with practical disability insurance education, planning strategies, product information, and real-world insights.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Whether you're structuring a business disability insurance solution, comparing disability insurance products, or looking to expand your disability insurance knowledge, choose a topic below to continue learning",
+   "text": "Whether you're structuring a business disability insurance solution, comparing disability insurance products, or looking to expand your disability insurance knowledge, choose a topic below to continue learning",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "section",
+   "id": "comp-msp05w692"
+  },
+  {
+   "t": "h2",
+   "html": "<strong>Choose a Topic to Explore</strong>",
+   "text": "Choose a Topic to Explore",
+   "cls": "font_2 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Business Disability Insurance</strong>",
+   "text": "Business Disability Insurance",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Explore disability insurance solutions designed to help businesses prepare for the financial impact of a disability. Learn how Business Overhead Expense, Key Person, Buy-Sell, Loan Protection, and other business planning strategies can help protect business continuity, preserve financial stability, and support long-term plans.",
+   "text": "Explore disability insurance solutions designed to help businesses prepare for the financial impact of a disability. Learn how Business Overhead Expense, Key Person, Buy-Sell, Loan Protection, and other business planning strategies can help protect business continuity, preserve financial stability, and support long-term plans.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/business-disability-insurance",
+   "text": "Learn More",
+   "target": "_self"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Individual Disability Insurance</strong>",
+   "text": "Individual Disability Insurance",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Learn the fundamentals of individual disability insurance, including income replacement strategies, policy features, optional riders, and benefit design. Explore how disability insurance can help protect a client's ability to earn an income while supporting long-term financial planning and overall financial security.",
+   "text": "Learn the fundamentals of individual disability insurance, including income replacement strategies, policy features, optional riders, and benefit design. Explore how disability insurance can help protect a client's ability to earn an income while supporting long-term financial planning and overall financial security.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/individual-disability-insurance",
+   "text": "Learn More",
+   "target": "_self"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Specialized Disability Solutions</strong>",
+   "text": "Specialized Disability Solutions",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Discover specialized disability insurance solutions designed for unique planning situations and client needs. Learn about products such as Guaranteed Standard Issue (GSI), Excess Disability Insurance, Loss of License, and other specialized planning solutions.",
+   "text": "Discover specialized disability insurance solutions designed for unique planning situations and client needs. Learn about products such as Guaranteed Standard Issue (GSI), Excess Disability Insurance, Loss of License, and other specialized planning solutions.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/specialized-disability-insurance-solutions",
+   "text": "Learn More",
+   "target": "_self"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Disability Insurance Markets</strong>",
+   "text": "Disability Insurance Markets",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Different occupations, income structures, and planning objectives often require unique disability insurance strategies. Explore educational content covering the disability insurance markets commonly served by Source Brokerage, including medical professionals, business owners, executives, government employees, blue-collar occupations, and other specialized markets.",
+   "text": "Different occupations, income structures, and planning objectives often require unique disability insurance strategies. Explore educational content covering the disability insurance markets commonly served by Source Brokerage, including medical professionals, business owners, executives, government employees, blue-collar occupations, and other specialized markets.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/disability-insurance-markets",
+   "text": "Learn More",
+   "target": "_self"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Disability Insurance Glossary</strong>",
+   "text": "Disability Insurance Glossary",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Build your disability insurance knowledge with clear explanations of common industry terminology, policy provisions, planning concepts, and insurance definitions. Whether you're learning the fundamentals or looking for a quick refresher, our glossary is designed to simplify complex disability insurance concepts.",
+   "text": "Build your disability insurance knowledge with clear explanations of common industry terminology, policy provisions, planning concepts, and insurance definitions. Whether you're learning the fundamentals or looking for a quick refresher, our glossary is designed to simplify complex disability insurance concepts.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/disability-insurance-glossary",
+   "text": "Learn More",
+   "target": "_self"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Underwriting Insights</strong>",
+   "text": "Underwriting Insights",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Develop a better understanding of the disability insurance underwriting process through educational content focused on underwriting concepts, financial considerations, medical evaluations, and application requirements. Rather than emphasizing carrier-specific guidelines, this resource explains how the underwriting process works and why it matters.",
+   "text": "Develop a better understanding of the disability insurance underwriting process through educational content focused on underwriting concepts, financial considerations, medical evaluations, and application requirements. Rather than emphasizing carrier-specific guidelines, this resource explains how the underwriting process works and why it matters.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/disability-insurance-underwriting",
+   "text": "Learn More",
+   "target": "_self"
+  },
+  {
+   "t": "section",
+   "id": "comp-msp05w6r1"
+  },
+  {
+   "t": "h2",
+   "html": "Contact",
+   "text": "Contact",
+   "cls": "font_2 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Like what you see? Get in touch to learn more.",
+   "text": "Like what you see? Get in touch to learn more.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "form",
+   "fields": [
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "First Name",
+     "for": "input_comp-msp05w732",
+     "id": null,
+     "value": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": "first-name",
+     "placeholder": "",
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": "input_comp-msp05w732",
+     "value": ""
+    },
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Last Name",
+     "for": "input_comp-msp05w7d2",
+     "id": null,
+     "value": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": "last-name",
+     "placeholder": "",
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": "input_comp-msp05w7d2",
+     "value": ""
+    },
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Email",
+     "for": "input_comp-msp05w7e1",
+     "id": null,
+     "value": null
+    },
+    {
+     "tag": "input",
+     "type": "email",
+     "name": "email",
+     "placeholder": "",
+     "required": true,
+     "text": "",
+     "for": null,
+     "id": "input_comp-msp05w7e1",
+     "value": ""
+    },
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Message",
+     "for": "textarea_comp-msp05w7f",
+     "id": null,
+     "value": null
+    },
+    {
+     "tag": "textarea",
+     "type": null,
+     "name": null,
+     "placeholder": "",
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": "textarea_comp-msp05w7f",
+     "value": null
+    },
+    {
+     "tag": "button",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Send",
+     "for": null,
+     "id": null,
+     "value": null
+    }
+   ],
+   "text": "First Name | Last Name | Email | Message | Send | Thanks for submitting!"
+  }
+ ],
+ "footer": [
+  {
+   "t": "h2",
+   "html": "<strong>CONTACT US</strong>",
+   "text": "CONTACT US",
+   "cls": "font_2 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "CONTACT",
+   "text": "CONTACT",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "LOCATION",
+   "text": "LOCATION",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "OPENING HOURS",
+   "text": "OPENING HOURS",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Email: <a href=\"mailto:quotes@sourcebrokerage.com\">quotes@sourcebrokerage.com</a><br> Phone: 888.543.3634<br>",
+   "text": "Email: quotes@sourcebrokerage.com Phone: 888.543.3634",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "13650 Fiddlesticks Blvd. #202-177, Fort Myers, FL 33912",
+   "text": "13650 Fiddlesticks Blvd. #202-177, Fort Myers, FL 33912",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Mon - Fri: 9am - 6pm est.",
+   "text": "Mon - Fri: 9am - 6pm est.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Saturday: Closed",
+   "text": "Saturday: Closed",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Sunday: Closed",
+   "text": "Sunday: Closed",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "mailto:keith@sourcebrokerage.com?subject=Athlete%20Coverage%20Interest",
+   "text": "Let's Talk",
+   "target": "_self"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/disability-insurance-resources",
+   "text": "Back to Top",
+   "target": "_self"
+  },
+  {
+   "t": "p",
+   "html": "© 2026 Source Brokerage, LLC. All Rights Reserved.",
+   "text": "© 2026 Source Brokerage, LLC. All Rights Reserved.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Source Brokerage, LLC of Fort Myers, Florida, founded in 1992, is independently owned and operated and is not affiliated with the Indianapolis-based Source Brokerage acquired by Simplicity Group",
+   "text": "Source Brokerage, LLC of Fort Myers, Florida, founded in 1992, is independently owned and operated and is not affiliated with the Indianapolis-based Source Brokerage acquired by Simplicity Group",
+   "cls": "font_8 wixui-rich-text__text"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+.venv/
+original/html/
+original/img/
+original/thumbs/
+original/shots/
+original/contact-sheet.jpg
+shots/
+__pycache__/
+.DS_Store
+.playwright-mcp/
+council/
+tools/summary.py
+tools/astra_packet.py
+tools/save_reports.py
+redirects/cdx.txt

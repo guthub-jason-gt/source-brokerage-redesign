@@ -1,0 +1,990 @@
+{
+ "head": {
+  "title": "Disability Insurance Glossary | Source Brokerage",
+  "desc": "Explore common disability insurance terms, definitions, policy provisions, riders, underwriting terminology, and other important DI concepts.",
+  "ogimg": ""
+ },
+ "header": [
+  {
+   "t": "linkopen",
+   "href": "https://www.sourcebrokerage.com"
+  },
+  {
+   "t": "img",
+   "src": "https://static.wixstatic.com/media/1c1eb5_c603470a6e624f599982234cb08c4fd6~mv2.png",
+   "alt": "",
+   "w": "209",
+   "h": "209"
+  },
+  {
+   "t": "linkclose"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<a href=\"https://www.sourcebrokerage.com\">About Us</a>",
+    "<a href=\"https://www.sourcebrokerage.com/our-services\">Our Services</a>",
+    "<a href=\"https://www.sourcebrokerage.com/disability-insurance-learning-center\">Learning Center</a>",
+    "<a href=\"https://www.sourcebrokerage.com/disability-insurance-carriers\">Our Carriers</a>",
+    "<a href=\"https://www.sourcebrokerage.com/quotes\">Quotes</a>",
+    "<a href=\"https://www.sourcebrokerage.com\">Testimonials</a>",
+    "<a href=\"https://www.sourcebrokerage.com/contact-10\">Contact</a>",
+    "More..."
+   ]
+  }
+ ],
+ "main": [
+  {
+   "t": "section",
+   "id": "comp-msrvaxmk"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/disability-insurance-resources",
+   "text": "Learning Center",
+   "target": "_self"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Disability Insurance Glossary</strong>",
+   "text": "Disability Insurance Glossary",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Disability insurance includes terminology that can vary across policies, carriers, and types of coverage. Understanding these terms can make it easier to evaluate policy provisions, compare coverage, and communicate disability insurance concepts with clients.",
+   "text": "Disability insurance includes terminology that can vary across policies, carriers, and types of coverage. Understanding these terms can make it easier to evaluate policy provisions, compare coverage, and communicate disability insurance concepts with clients.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Use this glossary to explore common disability insurance terms, policy features, riders, underwriting terminology, and business disability insurance concepts.",
+   "text": "Use this glossary to explore common disability insurance terms, policy features, riders, underwriting terminology, and business disability insurance concepts.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "section",
+   "id": "comp-msrvaxmn"
+  },
+  {
+   "t": "h2",
+   "html": "<strong>Disability Insurance Terms &amp; Definitions</strong>",
+   "text": "Disability Insurance Terms & Definitions",
+   "cls": "font_2 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Disability insurance policy language and definitions can vary by carrier and contract. The definitions below provide a general overview of commonly used disability insurance terminology and should not replace the specific language contained within an individual policy or group plan.",
+   "text": "Disability insurance policy language and definitions can vary by carrier and contract. The definitions below provide a general overview of commonly used disability insurance terminology and should not replace the specific language contained within an individual policy or group plan.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "A",
+   "text": "A",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Activities of Daily Living (ADLs)",
+   "text": "Activities of Daily Living (ADLs)",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Basic activities used to measure an individual's ability to independently perform everyday personal tasks. Common ADLs include bathing, dressing, eating, toileting, transferring, and continence. An inability to perform a specified number of ADLs may be used as part of the definition of a catastrophic disability or other policy benefit.",
+   "text": "Basic activities used to measure an individual's ability to independently perform everyday personal tasks. Common ADLs include bathing, dressing, eating, toileting, transferring, and continence. An inability to perform a specified number of ADLs may be used as part of the definition of a catastrophic disability or other policy benefit.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Any-Occupation",
+   "text": "Any-Occupation",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A definition of disability that considers an insured's ability to work in another occupation, subject to the specific requirements of the policy. Some disability policies may use an Own-Occupation definition initially and transition to an Any-Occupation definition after a specified period.",
+   "text": "A definition of disability that considers an insured's ability to work in another occupation, subject to the specific requirements of the policy. Some disability policies may use an Own-Occupation definition initially and transition to an Any-Occupation definition after a specified period.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Attending Physician Statement (APS)",
+   "text": "Attending Physician Statement (APS)",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "An Attending Physician Statement (APS) is medical information requested from an applicant’s physician or medical provider during the insurance underwriting process. An APS may include medical history, diagnoses, treatment information, medications, test results, follow-up recommendations, and other information relevant to evaluating an applicant’s health.",
+   "text": "An Attending Physician Statement (APS) is medical information requested from an applicant’s physician or medical provider during the insurance underwriting process. An APS may include medical history, diagnoses, treatment information, medications, test results, follow-up recommendations, and other information relevant to evaluating an applicant’s health.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Insurance carriers may request an APS when additional medical information is needed to evaluate an application. The specific records or information requested depend on the applicant’s medical history and the carrier’s underwriting requirements.",
+   "text": "Insurance carriers may request an APS when additional medical information is needed to evaluate an application. The specific records or information requested depend on the applicant’s medical history and the carrier’s underwriting requirements.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Automatic Increase Benefit",
+   "text": "Automatic Increase Benefit",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "An Automatic Increase Benefit is a policy feature or rider that may automatically increase an insured's disability benefit over a specified period, helping coverage keep pace with anticipated increases in income.",
+   "text": "An Automatic Increase Benefit is a policy feature or rider that may automatically increase an insured's disability benefit over a specified period, helping coverage keep pace with anticipated increases in income.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Unlike a Future Increase Option, an Automatic Increase Benefit may provide scheduled increases without requiring the insured to separately apply for each increase, subject to the terms and limitations of the policy.",
+   "text": "Unlike a Future Increase Option, an Automatic Increase Benefit may provide scheduled increases without requiring the insured to separately apply for each increase, subject to the terms and limitations of the policy.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Benefit Amount",
+   "text": "Benefit Amount",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "The amount of disability insurance benefits an insured may be eligible to receive under the terms of the policy. Benefits may be structured as a monthly amount, lump sum, reimbursement of eligible expenses, or another form depending on the type of disability insurance.",
+   "text": "The amount of disability insurance benefits an insured may be eligible to receive under the terms of the policy. Benefits may be structured as a monthly amount, lump sum, reimbursement of eligible expenses, or another form depending on the type of disability insurance.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Benefit Period",
+   "text": "Benefit Period",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "The maximum period during which disability benefits may be payable for a qualifying disability. Depending on the policy, benefits may be available for a specified number of months or years, or potentially through a stated age.",
+   "text": "The maximum period during which disability benefits may be payable for a qualifying disability. Depending on the policy, benefits may be available for a specified number of months or years, or potentially through a stated age.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Business Overhead Expense (BOE) Disability Insurance",
+   "text": "Business Overhead Expense (BOE) Disability Insurance",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Business disability insurance designed to reimburse eligible operating expenses when an insured business owner experiences a qualifying disability. Covered expenses may include rent, employee salaries, utilities, and other eligible business overhead.",
+   "text": "Business disability insurance designed to reimburse eligible operating expenses when an insured business owner experiences a qualifying disability. Covered expenses may include rent, employee salaries, utilities, and other eligible business overhead.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Buy-Sell Disability Insurance",
+   "text": "Buy-Sell Disability Insurance",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Disability insurance designed to help provide funding for the purchase of a disabled business owner's ownership interest under a buy-sell arrangement.",
+   "text": "Disability insurance designed to help provide funding for the purchase of a disabled business owner's ownership interest under a buy-sell arrangement.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "C",
+   "text": "C",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Catastrophic Disability Benefit",
+   "text": "Catastrophic Disability Benefit",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "An additional disability benefit that may become payable when an insured experiences a severe disability meeting requirements established by the policy. Eligibility may be based on an inability to perform certain Activities of Daily Living, cognitive impairment, or another qualifying condition defined by the contract.",
+   "text": "An additional disability benefit that may become payable when an insured experiences a severe disability meeting requirements established by the policy. Eligibility may be based on an inability to perform certain Activities of Daily Living, cognitive impairment, or another qualifying condition defined by the contract.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Conditional Receipt",
+   "text": "Conditional Receipt",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A receipt that may provide a limited form of conditional insurance coverage while an application is being underwritten, subject to the specific requirements and conditions stated in the receipt. Availability and terms vary by carrier and product.",
+   "text": "A receipt that may provide a limited form of conditional insurance coverage while an application is being underwritten, subject to the specific requirements and conditions stated in the receipt. Availability and terms vary by carrier and product.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Cost of Living Adjustment (COLA)",
+   "text": "Cost of Living Adjustment (COLA)",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A policy rider or feature designed to help disability benefits keep pace with inflation during a qualifying disability. COLA generally applies to eligible benefits after a disability has occurred rather than automatically increasing the insured's base monthly benefit while they are healthy.",
+   "text": "A policy rider or feature designed to help disability benefits keep pace with inflation during a qualifying disability. COLA generally applies to eligible benefits after a disability has occurred rather than automatically increasing the insured's base monthly benefit while they are healthy.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "D",
+   "text": "D",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Definition of Disability",
+   "text": "Definition of Disability",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "The contractual provision that establishes the circumstances under which an insured is considered disabled and may qualify for benefits. Definitions can vary significantly between policies and may include Own-Occupation, Modified Own-Occupation, Any-Occupation, or other contractual definitions.",
+   "text": "The contractual provision that establishes the circumstances under which an insured is considered disabled and may qualify for benefits. Definitions can vary significantly between policies and may include Own-Occupation, Modified Own-Occupation, Any-Occupation, or other contractual definitions.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Disability Buyout Insurance",
+   "text": "Disability Buyout Insurance",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Another term commonly associated with Buy-Sell Disability Insurance. It is designed to help fund the purchase of a disabled owner's business interest following a qualifying disability and satisfaction of the applicable policy requirements.",
+   "text": "Another term commonly associated with Buy-Sell Disability Insurance. It is designed to help fund the purchase of a disabled owner's business interest following a qualifying disability and satisfaction of the applicable policy requirements.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Disability Insurance (DI)",
+   "text": "Disability Insurance (DI)",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Insurance designed to provide financial protection when a qualifying illness or injury prevents or limits an insured's ability to work. Disability insurance may protect personal income, business expenses, business ownership interests, loan obligations, or other eligible financial risks depending on the type of coverage.",
+   "text": "Insurance designed to provide financial protection when a qualifying illness or injury prevents or limits an insured's ability to work. Disability insurance may protect personal income, business expenses, business ownership interests, loan obligations, or other eligible financial risks depending on the type of coverage.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "E",
+   "text": "E",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Elimination Period",
+   "text": "Elimination Period",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "The period of qualifying disability that generally must be satisfied before disability benefits become payable. It is sometimes referred to as a waiting period.",
+   "text": "The period of qualifying disability that generally must be satisfied before disability benefits become payable. It is sometimes referred to as a waiting period.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Exclusion",
+   "text": "Exclusion",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A policy provision that excludes coverage for a particular medical condition, activity, body part, circumstance, or other specified risk. An exclusion may be included when the carrier is willing to issue coverage but is unwilling to insure a particular risk.",
+   "text": "A policy provision that excludes coverage for a particular medical condition, activity, body part, circumstance, or other specified risk. An exclusion may be included when the carrier is willing to issue coverage but is unwilling to insure a particular risk.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Executive Bonus Disability Insurance",
+   "text": "Executive Bonus Disability Insurance",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A compensation strategy in which an employer provides additional compensation to help a selected employee purchase individually owned disability insurance. The employee generally owns the underlying individual policy.",
+   "text": "A compensation strategy in which an employer provides additional compensation to help a selected employee purchase individually owned disability insurance. The employee generally owns the underlying individual policy.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "F",
+   "text": "F",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Financial Underwriting",
+   "text": "Financial Underwriting",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "The process used by an insurance carrier to evaluate an applicant's income, existing disability coverage, employment structure, and other financial information to determine the amount of disability insurance that may be available.",
+   "text": "The process used by an insurance carrier to evaluate an applicant's income, existing disability coverage, employment structure, and other financial information to determine the amount of disability insurance that may be available.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Future Increase Option (FIO)",
+   "text": "Future Increase Option (FIO)",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A rider or policy feature that may allow an insured to apply for additional disability insurance as income increases without undergoing new medical underwriting, subject to financial eligibility and the provisions of the policy or rider.",
+   "text": "A rider or policy feature that may allow an insured to apply for additional disability insurance as income increases without undergoing new medical underwriting, subject to financial eligibility and the provisions of the policy or rider.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "G",
+   "text": "G",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Guaranteed Renewable",
+   "text": "Guaranteed Renewable",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A policy provision generally allowing an insured to continue coverage as long as required premiums are paid. Under a Guaranteed Renewable policy, the carrier cannot cancel an individual insured's coverage but may retain the ability to change premiums for an entire eligible class of policyholders, subject to the terms of the contract and applicable law.",
+   "text": "A policy provision generally allowing an insured to continue coverage as long as required premiums are paid. Under a Guaranteed Renewable policy, the carrier cannot cancel an individual insured's coverage but may retain the ability to change premiums for an entire eligible class of policyholders, subject to the terms of the contract and applicable law.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Guaranteed Standard Issue (GSI) Disability Insurance",
+   "text": "Guaranteed Standard Issue (GSI) Disability Insurance",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "An Individual Disability Insurance arrangement established for an eligible group that allows qualifying participants to obtain coverage with limited or no traditional individual medical underwriting, subject to the requirements of the GSI program.",
+   "text": "An Individual Disability Insurance arrangement established for an eligible group that allows qualifying participants to obtain coverage with limited or no traditional individual medical underwriting, subject to the requirements of the GSI program.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "I",
+   "text": "I",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Individual Disability Insurance (IDI)",
+   "text": "Individual Disability Insurance (IDI)",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "An individually owned insurance policy designed to help replace a portion of an insured's earned income during a qualifying disability. Coverage can generally be designed around the insured's income, occupation, existing benefits, and individual coverage needs.",
+   "text": "An individually owned insurance policy designed to help replace a portion of an insured's earned income during a qualifying disability. Coverage can generally be designed around the insured's income, occupation, existing benefits, and individual coverage needs.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Income Protection",
+   "text": "Income Protection",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A general term describing strategies designed to help protect an individual's earned income against the financial consequences of a disability. Individual Disability Insurance is one form of income protection.",
+   "text": "A general term describing strategies designed to help protect an individual's earned income against the financial consequences of a disability. Individual Disability Insurance is one form of income protection.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "K",
+   "text": "K",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Key Person Disability Insurance",
+   "text": "Key Person Disability Insurance",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Business disability insurance designed to help protect a business against the financial impact of a qualifying disability affecting an important owner, executive, or employee.",
+   "text": "Business disability insurance designed to help protect a business against the financial impact of a qualifying disability affecting an important owner, executive, or employee.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "Loan Protection Disability Insurance",
+   "text": "Loan Protection Disability Insurance",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Business disability insurance designed to help protect eligible business or practice loan obligations when an insured borrower experiences a qualifying disability. Depending on the coverage, benefits may be structured around monthly loan obligations, a lump-sum benefit, or another available benefit design.",
+   "text": "Business disability insurance designed to help protect eligible business or practice loan obligations when an insured borrower experiences a qualifying disability. Depending on the coverage, benefits may be structured around monthly loan obligations, a lump-sum benefit, or another available benefit design.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Long-Term Disability Insurance (LTD)",
+   "text": "Long-Term Disability Insurance (LTD)",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Disability insurance designed to help replace a portion of earned income during an extended qualifying disability. Individual LTD policies may provide benefits for a specified number of years or potentially through a stated age, depending on the coverage selected.",
+   "text": "Disability insurance designed to help replace a portion of earned income during an extended qualifying disability. Individual LTD policies may provide benefits for a specified number of years or potentially through a stated age, depending on the coverage selected.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Loss of Income",
+   "text": "Loss of Income",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A reduction in earned income that may be considered when determining eligibility or benefits under certain Residual or Partial Disability provisions. The method used to calculate a loss of income varies by policy.",
+   "text": "A reduction in earned income that may be considered when determining eligibility or benefits under certain Residual or Partial Disability provisions. The method used to calculate a loss of income varies by policy.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Loss Payee",
+   "text": "Loss Payee",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A person or entity designated to receive some or all of the proceeds of an insurance policy when specified conditions are met. A loss payee arrangement may be used in certain business or loan-related disability insurance situations.",
+   "text": "A person or entity designated to receive some or all of the proceeds of an insurance policy when specified conditions are met. A loss payee arrangement may be used in certain business or loan-related disability insurance situations.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "M",
+   "text": "M",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Medical Underwriting",
+   "text": "Medical Underwriting",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "The process through which an insurance carrier evaluates an applicant's medical history and other health-related information to determine eligibility for coverage and the terms under which a policy may be offered.",
+   "text": "The process through which an insurance carrier evaluates an applicant's medical history and other health-related information to determine eligibility for coverage and the terms under which a policy may be offered.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Mental/Nervous Limitation",
+   "text": "Mental/Nervous Limitation",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A policy provision that may limit the duration or availability of benefits for disabilities resulting from certain mental, nervous, psychiatric, or substance-related conditions. Definitions and limitations vary significantly by policy.",
+   "text": "A policy provision that may limit the duration or availability of benefits for disabilities resulting from certain mental, nervous, psychiatric, or substance-related conditions. Definitions and limitations vary significantly by policy.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Modified Own-Occupation",
+   "text": "Modified Own-Occupation",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A definition of disability generally based on an insured's inability to perform the duties of their own occupation while also considering whether the insured is working or able to work in another occupation. The exact definition varies by policy.",
+   "text": "A definition of disability generally based on an insured's inability to perform the duties of their own occupation while also considering whether the insured is working or able to work in another occupation. The exact definition varies by policy.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Monthly Benefit",
+   "text": "Monthly Benefit",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "The amount of disability insurance benefit that may be payable each month during a qualifying disability, subject to the terms and provisions of the policy.",
+   "text": "The amount of disability insurance benefit that may be payable each month during a qualifying disability, subject to the terms and provisions of the policy.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Multi-Life Disability Insurance",
+   "text": "Multi-Life Disability Insurance",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "An arrangement through which multiple individuals associated with a common employer or eligible group obtain individually owned disability insurance policies. Depending on the program, Multi-Life arrangements may provide access to discounts or other program features.",
+   "text": "An arrangement through which multiple individuals associated with a common employer or eligible group obtain individually owned disability insurance policies. Depending on the program, Multi-Life arrangements may provide access to discounts or other program features.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "N",
+   "text": "N",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Non-Cancelable",
+   "text": "Non-Cancelable",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A policy provision generally preventing the insurance carrier from canceling the policy, changing its contractual provisions, or increasing the insured's premium as long as required premiums are paid and the policy remains in force, subject to the terms of the contract.",
+   "text": "A policy provision generally preventing the insurance carrier from canceling the policy, changing its contractual provisions, or increasing the insured's premium as long as required premiums are paid and the policy remains in force, subject to the terms of the contract.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Non-Medical Underwriting",
+   "text": "Non-Medical Underwriting",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "An underwriting approach that may allow eligible applicants to obtain coverage without traditional medical requirements such as an examination, laboratory testing, or certain medical records. This does not necessarily mean that no health information is considered.",
+   "text": "An underwriting approach that may allow eligible applicants to obtain coverage without traditional medical requirements such as an examination, laboratory testing, or certain medical records. This does not necessarily mean that no health information is considered.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Occupational Class",
+   "text": "Occupational Class",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A classification assigned by an insurance carrier based on an individual's occupation and job duties. Occupational class can affect eligibility, available benefits, policy provisions, and the cost of disability insurance.",
+   "text": "A classification assigned by an insurance carrier based on an individual's occupation and job duties. Occupational class can affect eligibility, available benefits, policy provisions, and the cost of disability insurance.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Own-Occupation",
+   "text": "Own-Occupation",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A definition of disability that generally evaluates whether an insured can perform the material and substantial duties of their occupation. How benefits apply, including whether an insured may work in another occupation, depends on the specific contractual definition.",
+   "text": "A definition of disability that generally evaluates whether an insured can perform the material and substantial duties of their occupation. How benefits apply, including whether an insured may work in another occupation, depends on the specific contractual definition.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "P",
+   "text": "P",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Partial Disability",
+   "text": "Partial Disability",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A policy provision or benefit addressing a disability that limits an insured's ability to work without causing a complete inability to perform all occupational duties. Eligibility requirements and benefit calculations vary by policy.",
+   "text": "A policy provision or benefit addressing a disability that limits an insured's ability to work without causing a complete inability to perform all occupational duties. Eligibility requirements and benefit calculations vary by policy.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Participation Limit",
+   "text": "Participation Limit",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "The maximum amount of disability insurance an insurer may allow based on an individual's income and existing disability coverage. Participation limits vary by carrier and financial circumstances.",
+   "text": "The maximum amount of disability insurance an insurer may allow based on an individual's income and existing disability coverage. Participation limits vary by carrier and financial circumstances.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Policy Rider",
+   "text": "Policy Rider",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "An optional or included provision that modifies or adds benefits, features, limitations, or other terms to an insurance policy.",
+   "text": "An optional or included provision that modifies or adds benefits, features, limitations, or other terms to an insurance policy.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Pre-Existing Condition",
+   "text": "Pre-Existing Condition",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A medical condition or circumstance existing before the effective date of coverage that may be subject to limitations or exclusions depending on the policy and applicable provisions.",
+   "text": "A medical condition or circumstance existing before the effective date of coverage that may be subject to limitations or exclusions depending on the policy and applicable provisions.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Presumptive Disability",
+   "text": "Presumptive Disability",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A policy provision under which certain severe losses or conditions may automatically satisfy the policy's requirements for total disability. The specific conditions qualifying as presumptive disabilities vary by policy.",
+   "text": "A policy provision under which certain severe losses or conditions may automatically satisfy the policy's requirements for total disability. The specific conditions qualifying as presumptive disabilities vary by policy.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "R",
+   "text": "R",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Rating",
+   "text": "Rating",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "An underwriting decision that increases the premium for coverage because of an applicant's medical history, occupation, activities, or another risk factor. The amount and structure of a rating vary by carrier and circumstance.",
+   "text": "An underwriting decision that increases the premium for coverage because of an applicant's medical history, occupation, activities, or another risk factor. The amount and structure of a rating vary by carrier and circumstance.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Recovery Benefit",
+   "text": "Recovery Benefit",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A policy provision that may provide benefits following a period of disability when the insured has returned to work but continues to experience a qualifying financial loss associated with the prior disability. Requirements vary by policy.",
+   "text": "A policy provision that may provide benefits following a period of disability when the insured has returned to work but continues to experience a qualifying financial loss associated with the prior disability. Requirements vary by policy.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Recurrent Disability",
+   "text": "Recurrent Disability",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A Recurrent Disability is a disability that returns after an insured has recovered from a previous disability caused by the same or a related condition.",
+   "text": "A Recurrent Disability is a disability that returns after an insured has recovered from a previous disability caused by the same or a related condition.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Depending on the policy and the amount of time between periods of disability, a recurrent disability may be treated as a continuation of the previous claim rather than a new disability. This may affect whether a new elimination period must be satisfied and how the benefit period is determined",
+   "text": "Depending on the policy and the amount of time between periods of disability, a recurrent disability may be treated as a continuation of the previous claim rather than a new disability. This may affect whether a new elimination period must be satisfied and how the benefit period is determined",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Residual Disability",
+   "text": "Residual Disability",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A policy provision that may provide benefits when an insured continues working but experiences a qualifying reduction in income, duties, time worked, or another measure defined by the policy because of a disability.",
+   "text": "A policy provision that may provide benefits when an insured continues working but experiences a qualifying reduction in income, duties, time worked, or another measure defined by the policy because of a disability.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Retroactive Injury Benefit Rider",
+   "text": "Retroactive Injury Benefit Rider",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A Retroactive Injury Benefit Rider is a disability insurance rider that may provide benefits from the date of a qualifying accidental injury when the insured's disability continues beyond a specified period.",
+   "text": "A Retroactive Injury Benefit Rider is a disability insurance rider that may provide benefits from the date of a qualifying accidental injury when the insured's disability continues beyond a specified period.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Although the policy may normally include an elimination period before benefits become payable, this rider can allow eligible benefits associated with a qualifying injury to be paid retroactively, subject to the specific terms and requirements of the policy.",
+   "text": "Although the policy may normally include an elimination period before benefits become payable, this rider can allow eligible benefits associated with a qualifying injury to be paid retroactively, subject to the specific terms and requirements of the policy.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Return of Premium (ROP)",
+   "text": "Return of Premium (ROP)",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A policy feature or product design that may return a portion of eligible premiums when specified requirements are satisfied. The timing, amount, and conditions associated with a Return of Premium benefit vary by policy.",
+   "text": "A policy feature or product design that may return a portion of eligible premiums when specified requirements are satisfied. The timing, amount, and conditions associated with a Return of Premium benefit vary by policy.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "S",
+   "text": "S",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Short-Term Disability Insurance (STD)",
+   "text": "Short-Term Disability Insurance (STD)",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Disability insurance designed to provide income protection during shorter periods of qualifying disability. STD generally has a shorter elimination period and benefit period than Long-Term Disability Insurance.",
+   "text": "Disability insurance designed to provide income protection during shorter periods of qualifying disability. STD generally has a shorter elimination period and benefit period than Long-Term Disability Insurance.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Simplified Underwriting",
+   "text": "Simplified Underwriting",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "An underwriting process that may require less medical information than traditional fully underwritten coverage. Requirements and eligibility vary by carrier and program.",
+   "text": "An underwriting process that may require less medical information than traditional fully underwritten coverage. Requirements and eligibility vary by carrier and program.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Social Security Disability Rider",
+   "text": "Social Security Disability Rider",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A Social Security Disability Rider is a disability insurance rider that provides an additional benefit based on the insured's eligibility for certain government disability benefits, particularly Social Security Disability Insurance (SSDI).",
+   "text": "A Social Security Disability Rider is a disability insurance rider that provides an additional benefit based on the insured's eligibility for certain government disability benefits, particularly Social Security Disability Insurance (SSDI).",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Depending on the rider, the benefit payable by the insurance policy may be reduced by benefits received from Social Security or other specified government programs. If the insured does not receive an applicable government benefit, the rider may provide some or all of the stated rider benefit, subject to the policy's provisions.",
+   "text": "Depending on the rider, the benefit payable by the insurance policy may be reduced by benefits received from Social Security or other specified government programs. If the insured does not receive an applicable government benefit, the rider may provide some or all of the stated rider benefit, subject to the policy's provisions.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Specialty Own-Occupation",
+   "text": "Specialty Own-Occupation",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "An Own-Occupation provision that may recognize an insured's medical, dental, or other professional specialty when determining their occupation for purposes of a disability claim. Whether and how a specialty is recognized depends on the specific policy language and occupational duties.",
+   "text": "An Own-Occupation provision that may recognize an insured's medical, dental, or other professional specialty when determining their occupation for purposes of a disability claim. Whether and how a specialty is recognized depends on the specific policy language and occupational duties.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Student Loan Rider",
+   "text": "Student Loan Rider",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A Student Loan Rider is an optional disability insurance rider designed to provide an additional benefit to help cover eligible student loan obligations during a qualifying disability.",
+   "text": "A Student Loan Rider is an optional disability insurance rider designed to provide an additional benefit to help cover eligible student loan obligations during a qualifying disability.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "The benefit is generally payable in addition to the policy's base disability benefit and may be subject to a separate maximum benefit amount, benefit period, and eligibility requirements. Covered loans and rider provisions vary by policy and carrier.",
+   "text": "The benefit is generally payable in addition to the policy's base disability benefit and may be subject to a separate maximum benefit amount, benefit period, and eligibility requirements. Covered loans and rider provisions vary by policy and carrier.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Survivor Benefit",
+   "text": "Survivor Benefit",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A Survivor Benefit is a policy provision that may provide an additional benefit to an eligible beneficiary if the insured dies while receiving disability benefits or after satisfying certain disability requirements.",
+   "text": "A Survivor Benefit is a policy provision that may provide an additional benefit to an eligible beneficiary if the insured dies while receiving disability benefits or after satisfying certain disability requirements.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "The amount of the benefit, eligibility requirements, and timing of payment vary by policy",
+   "text": "The amount of the benefit, eligibility requirements, and timing of payment vary by policy",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "T",
+   "text": "T",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Total Disability",
+   "text": "Total Disability",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A contractual definition describing the circumstances under which an insured is considered totally disabled for purposes of receiving benefits. The requirements depend on the definition of disability contained within the policy.",
+   "text": "A contractual definition describing the circumstances under which an insured is considered totally disabled for purposes of receiving benefits. The requirements depend on the definition of disability contained within the policy.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "True Own-Occupation",
+   "text": "True Own-Occupation",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A form of Own-Occupation definition that may allow an insured who cannot perform the material and substantial duties of their occupation to receive total disability benefits even if they choose to work in another occupation, subject to the specific terms of the policy.",
+   "text": "A form of Own-Occupation definition that may allow an insured who cannot perform the material and substantial duties of their occupation to receive total disability benefits even if they choose to work in another occupation, subject to the specific terms of the policy.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "W",
+   "text": "W",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Waiver of Premium",
+   "text": "Waiver of Premium",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A policy provision that may waive required premiums during a qualifying disability after applicable policy requirements have been satisfied. This allows coverage to remain in force without requiring the insured to continue paying premiums while eligible for the waiver.",
+   "text": "A policy provision that may waive required premiums during a qualifying disability after applicable policy requirements have been satisfied. This allows coverage to remain in force without requiring the insured to continue paying premiums while eligible for the waiver.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Continue Learning</strong>",
+   "text": "Continue Learning",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/disability-insurance-resources",
+   "text": "Learning Center",
+   "target": "_self"
+  }
+ ],
+ "footer": [
+  {
+   "t": "h2",
+   "html": "<strong>CONTACT US</strong>",
+   "text": "CONTACT US",
+   "cls": "font_2 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "CONTACT",
+   "text": "CONTACT",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "LOCATION",
+   "text": "LOCATION",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "OPENING HOURS",
+   "text": "OPENING HOURS",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Email: <a href=\"mailto:quotes@sourcebrokerage.com\">quotes@sourcebrokerage.com</a><br> Phone: 888.543.3634<br>",
+   "text": "Email: quotes@sourcebrokerage.com Phone: 888.543.3634",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "13650 Fiddlesticks Blvd. #202-177, Fort Myers, FL 33912",
+   "text": "13650 Fiddlesticks Blvd. #202-177, Fort Myers, FL 33912",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Mon - Fri: 9am - 6pm est.",
+   "text": "Mon - Fri: 9am - 6pm est.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Saturday: Closed",
+   "text": "Saturday: Closed",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Sunday: Closed",
+   "text": "Sunday: Closed",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "mailto:keith@sourcebrokerage.com?subject=Athlete%20Coverage%20Interest",
+   "text": "Let's Talk",
+   "target": "_self"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/disability-insurance-glossary",
+   "text": "Back to Top",
+   "target": "_self"
+  },
+  {
+   "t": "p",
+   "html": "© 2026 Source Brokerage, LLC. All Rights Reserved.",
+   "text": "© 2026 Source Brokerage, LLC. All Rights Reserved.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Source Brokerage, LLC of Fort Myers, Florida, founded in 1992, is independently owned and operated and is not affiliated with the Indianapolis-based Source Brokerage acquired by Simplicity Group",
+   "text": "Source Brokerage, LLC of Fort Myers, Florida, founded in 1992, is independently owned and operated and is not affiliated with the Indianapolis-based Source Brokerage acquired by Simplicity Group",
+   "cls": "font_8 wixui-rich-text__text"
+  }
+ ]
+}

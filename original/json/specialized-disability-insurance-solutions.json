@@ -1,0 +1,421 @@
+{
+ "head": {
+  "title": "Specialized Disability Insurance Solutions | Source Brokerage",
+  "desc": "Explore specialized disability insurance solutions including GSI, Excess and High-Limit coverage, Loss of License, retirement savings protection, and athlete coverage.",
+  "ogimg": ""
+ },
+ "header": [
+  {
+   "t": "linkopen",
+   "href": "https://www.sourcebrokerage.com"
+  },
+  {
+   "t": "img",
+   "src": "https://static.wixstatic.com/media/1c1eb5_c603470a6e624f599982234cb08c4fd6~mv2.png",
+   "alt": "",
+   "w": "209",
+   "h": "209"
+  },
+  {
+   "t": "linkclose"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<a href=\"https://www.sourcebrokerage.com\">About Us</a>",
+    "<a href=\"https://www.sourcebrokerage.com/our-services\">Our Services</a>",
+    "<a href=\"https://www.sourcebrokerage.com/disability-insurance-learning-center\">Learning Center</a>",
+    "<a href=\"https://www.sourcebrokerage.com/disability-insurance-carriers\">Our Carriers</a>",
+    "<a href=\"https://www.sourcebrokerage.com/quotes\">Quotes</a>",
+    "<a href=\"https://www.sourcebrokerage.com\">Testimonials</a>",
+    "<a href=\"https://www.sourcebrokerage.com/contact-10\">Contact</a>",
+    "More..."
+   ]
+  }
+ ],
+ "main": [
+  {
+   "t": "section",
+   "id": "comp-msxbabgs"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/disability-insurance-resources",
+   "text": "Learning Center",
+   "target": "_self"
+  },
+  {
+   "t": "h1",
+   "html": "Specialized Disability Insurance Solutions",
+   "text": "Specialized Disability Insurance Solutions",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Not every disability insurance need fits within a traditional Individual or Business Disability Insurance solution. Specialized disability insurance products can help address unique planning situations, higher coverage needs, and financial risks that may require a different approach to income protection.",
+   "text": "Not every disability insurance need fits within a traditional Individual or Business Disability Insurance solution. Specialized disability insurance products can help address unique planning situations, higher coverage needs, and financial risks that may require a different approach to income protection.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "From Guaranteed Standard Issue and high-limit coverage to Loss of License, retirement savings protection, and other specialized solutions, these products can help financial advisors address disability insurance needs that extend beyond traditional coverage.",
+   "text": "From Guaranteed Standard Issue and high-limit coverage to Loss of License, retirement savings protection, and other specialized solutions, these products can help financial advisors address disability insurance needs that extend beyond traditional coverage.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "section",
+   "id": "comp-msxbabhe"
+  },
+  {
+   "t": "h2",
+   "html": "<strong>Choose a Topic to Explore</strong>",
+   "text": "Choose a Topic to Explore",
+   "cls": "font_2 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Guaranteed Standard Issue (GSI) Disability Insurance</strong>",
+   "text": "Guaranteed Standard Issue (GSI) Disability Insurance",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Learn how Guaranteed Standard Issue Disability Insurance can provide individually owned coverage to eligible participants of a qualifying group with limited or no traditional individual medical underwriting.",
+   "text": "Learn how Guaranteed Standard Issue Disability Insurance can provide individually owned coverage to eligible participants of a qualifying group with limited or no traditional individual medical underwriting.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/gsi-disability-insurance",
+   "text": "Learn More",
+   "target": "_self"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Excess &amp; High-Limit Disability Insurance</strong>",
+   "text": "Excess & High-Limit Disability Insurance",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Explore specialized disability insurance solutions for high-income individuals whose income protection needs may exceed the benefit and participation limits available through traditional disability insurance coverage.",
+   "text": "Explore specialized disability insurance solutions for high-income individuals whose income protection needs may exceed the benefit and participation limits available through traditional disability insurance coverage.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/excess-high-limit-disability-insurance",
+   "text": "Learn More",
+   "target": "_self"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Loss of License Insurance for Pilots</strong>",
+   "text": "Loss of License Insurance for Pilots",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Explore specialized disability insurance designed for professional pilots whose ability to earn an income depends on maintaining the medical certification required to perform their professional flying duties.",
+   "text": "Explore specialized disability insurance designed for professional pilots whose ability to earn an income depends on maintaining the medical certification required to perform their professional flying duties.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/disability-insurance-for-pilots",
+   "text": "Learn More",
+   "target": "_self"
+  },
+  {
+   "t": "p",
+   "html": "Learn how disability insurance can help address the impact a long-term disability may have on an individual's ability to continue saving for retirement and pursuing long-term financial goals.",
+   "text": "Learn how disability insurance can help address the impact a long-term disability may have on an individual's ability to continue saving for retirement and pursuing long-term financial goals.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/disability-insurance-for-retirement-savings",
+   "text": "Learn More",
+   "target": "_self"
+  },
+  {
+   "t": "p",
+   "html": "Explore alternative disability insurance solutions that may be available when medical history, occupation, financial circumstances, travel, or other factors make traditional disability insurance difficult to obtain.",
+   "text": "Explore alternative disability insurance solutions that may be available when medical history, occupation, financial circumstances, travel, or other factors make traditional disability insurance difficult to obtain.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/difficult-to-place-disability-insurance",
+   "text": "Learn More",
+   "target": "_self"
+  },
+  {
+   "t": "p",
+   "html": "Explore specialized disability insurance solutions for professional and collegiate athletes, including coverage designed to address serious injury, loss of future earning potential, draft-related risks, and permanent disability.",
+   "text": "Explore specialized disability insurance solutions for professional and collegiate athletes, including coverage designed to address serious injury, loss of future earning potential, draft-related risks, and permanent disability.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/disability-insurance-for-athletes",
+   "text": "Learn More",
+   "target": "_self"
+  },
+  {
+   "t": "h1",
+   "html": "Need Help With a Case?",
+   "text": "Need Help With a Case?",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Disability Insurance for Retirement Savings (DIRS)</strong>",
+   "text": "Disability Insurance for Retirement Savings (DIRS)",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Difficult-to-Place Disability Insurance</strong>",
+   "text": "Difficult-to-Place Disability Insurance",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Disability Insurance for Athletes</strong>",
+   "text": "Disability Insurance for Athletes",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Specialized disability insurance cases often involve unique coverage needs and underwriting considerations.",
+   "text": "Specialized disability insurance cases often involve unique coverage needs and underwriting considerations.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "While this guide provides general educational information, available solutions may vary based on occupation, income, medical history, existing coverage, and other individual circumstances.",
+   "text": "While this guide provides general educational information, available solutions may vary based on occupation, income, medical history, existing coverage, and other individual circumstances.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "If you're working on a case that may require a specialized disability insurance solution, Source Brokerage can help evaluate available options and identify an appropriate strategy based on your client's needs.",
+   "text": "If you're working on a case that may require a specialized disability insurance solution, Source Brokerage can help evaluate available options and identify an appropriate strategy based on your client's needs.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Request a Disability Insurance Quote",
+   "text": "Request a Disability Insurance Quote",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/quotes",
+   "text": "Quotes",
+   "target": "_self"
+  },
+  {
+   "t": "section",
+   "id": "comp-msxbabhz9"
+  },
+  {
+   "t": "h2",
+   "html": "Contact",
+   "text": "Contact",
+   "cls": "font_2 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Like what you see? Get in touch to learn more.",
+   "text": "Like what you see? Get in touch to learn more.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "form",
+   "fields": [
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "First Name",
+     "for": "input_comp-msxbabie3",
+     "id": null,
+     "value": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": "first-name",
+     "placeholder": "",
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": "input_comp-msxbabie3",
+     "value": ""
+    },
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Last Name",
+     "for": "input_comp-msxbabin",
+     "id": null,
+     "value": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": "last-name",
+     "placeholder": "",
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": "input_comp-msxbabin",
+     "value": ""
+    },
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Email",
+     "for": "input_comp-msxbabio",
+     "id": null,
+     "value": null
+    },
+    {
+     "tag": "input",
+     "type": "email",
+     "name": "email",
+     "placeholder": "",
+     "required": true,
+     "text": "",
+     "for": null,
+     "id": "input_comp-msxbabio",
+     "value": ""
+    },
+    {
+     "tag": "label",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Message",
+     "for": "textarea_comp-msxbabio6",
+     "id": null,
+     "value": null
+    },
+    {
+     "tag": "textarea",
+     "type": null,
+     "name": null,
+     "placeholder": "",
+     "required": false,
+     "text": "",
+     "for": null,
+     "id": "textarea_comp-msxbabio6",
+     "value": null
+    },
+    {
+     "tag": "button",
+     "type": null,
+     "name": null,
+     "placeholder": null,
+     "required": false,
+     "text": "Send",
+     "for": null,
+     "id": null,
+     "value": null
+    }
+   ],
+   "text": "First Name | Last Name | Email | Message | Send | Thanks for submitting!"
+  }
+ ],
+ "footer": [
+  {
+   "t": "h2",
+   "html": "<strong>CONTACT US</strong>",
+   "text": "CONTACT US",
+   "cls": "font_2 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "CONTACT",
+   "text": "CONTACT",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "LOCATION",
+   "text": "LOCATION",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "OPENING HOURS",
+   "text": "OPENING HOURS",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Email: <a href=\"mailto:quotes@sourcebrokerage.com\">quotes@sourcebrokerage.com</a><br> Phone: 888.543.3634<br>",
+   "text": "Email: quotes@sourcebrokerage.com Phone: 888.543.3634",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "13650 Fiddlesticks Blvd. #202-177, Fort Myers, FL 33912",
+   "text": "13650 Fiddlesticks Blvd. #202-177, Fort Myers, FL 33912",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Mon - Fri: 9am - 6pm est.",
+   "text": "Mon - Fri: 9am - 6pm est.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Saturday: Closed",
+   "text": "Saturday: Closed",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Sunday: Closed",
+   "text": "Sunday: Closed",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "mailto:keith@sourcebrokerage.com?subject=Athlete%20Coverage%20Interest",
+   "text": "Let's Talk",
+   "target": "_self"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/specialized-disability-insurance-solutions",
+   "text": "Back to Top",
+   "target": "_self"
+  },
+  {
+   "t": "p",
+   "html": "© 2026 Source Brokerage, LLC. All Rights Reserved.",
+   "text": "© 2026 Source Brokerage, LLC. All Rights Reserved.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Source Brokerage, LLC of Fort Myers, Florida, founded in 1992, is independently owned and operated and is not affiliated with the Indianapolis-based Source Brokerage acquired by Simplicity Group",
+   "text": "Source Brokerage, LLC of Fort Myers, Florida, founded in 1992, is independently owned and operated and is not affiliated with the Indianapolis-based Source Brokerage acquired by Simplicity Group",
+   "cls": "font_8 wixui-rich-text__text"
+  }
+ ]
+}

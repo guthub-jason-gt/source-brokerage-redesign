@@ -1,0 +1,411 @@
+{
+ "head": {
+  "title": "The Cost of Disability Insurance | Source Brokerage",
+  "desc": "Learn what affects the cost of disability insurance, including age, occupation, health, benefit amount, benefit period, and policy features.",
+  "ogimg": ""
+ },
+ "header": [
+  {
+   "t": "linkopen",
+   "href": "https://www.sourcebrokerage.com"
+  },
+  {
+   "t": "img",
+   "src": "https://static.wixstatic.com/media/1c1eb5_c603470a6e624f599982234cb08c4fd6~mv2.png",
+   "alt": "",
+   "w": "209",
+   "h": "209"
+  },
+  {
+   "t": "linkclose"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<a href=\"https://www.sourcebrokerage.com\">About Us</a>",
+    "<a href=\"https://www.sourcebrokerage.com/our-services\">Our Services</a>",
+    "<a href=\"https://www.sourcebrokerage.com/disability-insurance-learning-center\">Learning Center</a>",
+    "<a href=\"https://www.sourcebrokerage.com/disability-insurance-carriers\">Our Carriers</a>",
+    "<a href=\"https://www.sourcebrokerage.com/quotes\">Quotes</a>",
+    "<a href=\"https://www.sourcebrokerage.com\">Testimonials</a>",
+    "<a href=\"https://www.sourcebrokerage.com/contact-10\">Contact</a>",
+    "More..."
+   ]
+  }
+ ],
+ "main": [
+  {
+   "t": "section",
+   "id": "comp-msrqra88"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>The Cost of Disability Insurance</strong>",
+   "text": "The Cost of Disability Insurance",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "The cost of Individual Disability Insurance varies based on the insured, the amount of coverage selected, and how the policy is designed.",
+   "text": "The cost of Individual Disability Insurance varies based on the insured, the amount of coverage selected, and how the policy is designed.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Factors such as age, occupation, health history, monthly benefit, benefit period, elimination period, and optional policy features can all influence the premium. Because disability insurance is individually underwritten, two people with similar incomes may pay different amounts for coverage.",
+   "text": "Factors such as age, occupation, health history, monthly benefit, benefit period, elimination period, and optional policy features can all influence the premium. Because disability insurance is individually underwritten, two people with similar incomes may pay different amounts for coverage.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "section",
+   "id": "comp-msrqra8b"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>What Affects the Cost of Disability Insurance?</strong>",
+   "text": "What Affects the Cost of Disability Insurance?",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Individual Disability Insurance premiums are based on several factors related to both the insured and the coverage being purchased.",
+   "text": "Individual Disability Insurance premiums are based on several factors related to both the insured and the coverage being purchased.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Some of the most common factors include:",
+   "text": "Some of the most common factors include:",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "Age",
+    "Occupation",
+    "Health and medical history",
+    "Monthly benefit amount",
+    "Benefit period",
+    "Elimination period",
+    "Definition of disability",
+    "Optional riders and policy features",
+    "Available discounts",
+    "Individual underwriting considerations"
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Understanding these factors can help explain why disability insurance premiums can vary significantly from one individual to another.",
+   "text": "Understanding these factors can help explain why disability insurance premiums can vary significantly from one individual to another.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>How Does Occupation Affect Disability Insurance Cost?</strong>",
+   "text": "How Does Occupation Affect Disability Insurance Cost?",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Occupation can have a significant impact on the cost of disability insurance.",
+   "text": "Occupation can have a significant impact on the cost of disability insurance.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Insurance carriers generally classify occupations based on factors such as job duties, work environment, physical requirements, and the potential risk of disability.",
+   "text": "Insurance carriers generally classify occupations based on factors such as job duties, work environment, physical requirements, and the potential risk of disability.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "An individual working primarily in a professional office setting may therefore have different pricing and coverage options than someone working in a more physically demanding occupation.",
+   "text": "An individual working primarily in a professional office setting may therefore have different pricing and coverage options than someone working in a more physically demanding occupation.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Even individuals with similar job titles may be evaluated differently depending on their actual occupational duties.",
+   "text": "Even individuals with similar job titles may be evaluated differently depending on their actual occupational duties.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Does Age Affect the Cost of Disability Insurance?</strong>",
+   "text": "Does Age Affect the Cost of Disability Insurance?",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Yes. Age is an important factor in disability insurance pricing.",
+   "text": "Yes. Age is an important factor in disability insurance pricing.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Generally, purchasing coverage at a younger age can result in a lower initial premium than purchasing comparable coverage later in life.",
+   "text": "Generally, purchasing coverage at a younger age can result in a lower initial premium than purchasing comparable coverage later in life.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Health can also change over time, which means applying earlier may provide access to coverage before new medical conditions potentially affect eligibility, exclusions, ratings, or available benefits.",
+   "text": "Health can also change over time, which means applying earlier may provide access to coverage before new medical conditions potentially affect eligibility, exclusions, ratings, or available benefits.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>How Does Policy Design Affect the Premium?</strong>",
+   "text": "How Does Policy Design Affect the Premium?",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "The way an Individual Disability Insurance policy is structured can significantly affect its cost.",
+   "text": "The way an Individual Disability Insurance policy is structured can significantly affect its cost.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "For example, selecting a higher monthly benefit or longer benefit period will generally increase the premium.",
+   "text": "For example, selecting a higher monthly benefit or longer benefit period will generally increase the premium.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Choosing a longer elimination period may reduce the premium because the insured is assuming more of the short-term financial risk before benefits become payable.",
+   "text": "Choosing a longer elimination period may reduce the premium because the insured is assuming more of the short-term financial risk before benefits become payable.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Optional riders and enhanced policy features can also increase the cost of coverage.",
+   "text": "Optional riders and enhanced policy features can also increase the cost of coverage.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "For this reason, disability insurance should generally be designed around the individual's needs and priorities rather than simply selecting every available feature.",
+   "text": "For this reason, disability insurance should generally be designed around the individual's needs and priorities rather than simply selecting every available feature.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Can Health History Affect Disability Insurance Premiums?</strong>",
+   "text": "Can Health History Affect Disability Insurance Premiums?",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Yes. Individual Disability Insurance is generally medically underwritten.",
+   "text": "Yes. Individual Disability Insurance is generally medically underwritten.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Depending on an applicant's medical history, a carrier may offer coverage as applied for, modify the coverage, apply an exclusion, increase the premium, or determine that coverage cannot be offered.",
+   "text": "Depending on an applicant's medical history, a carrier may offer coverage as applied for, modify the coverage, apply an exclusion, increase the premium, or determine that coverage cannot be offered.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Underwriting decisions vary by carrier, which is one reason disability insurance options can differ between individuals with otherwise similar financial circumstances.",
+   "text": "Underwriting decisions vary by carrier, which is one reason disability insurance options can differ between individuals with otherwise similar financial circumstances.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h2",
+   "html": "<strong>Are Discounts Available on Disability Insurance?</strong>",
+   "text": "Are Discounts Available on Disability Insurance?",
+   "cls": "font_2 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Potentially. Certain carriers may offer discounts based on factors such as employer affiliation, professional associations, multi-life arrangements, medical student/resident/fellowship discounts or other qualifying programs.",
+   "text": "Potentially. Certain carriers may offer discounts based on factors such as employer affiliation, professional associations, multi-life arrangements, medical student/resident/fellowship discounts or other qualifying programs.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Discount availability and eligibility requirements vary by carrier and may change over time.",
+   "text": "Discount availability and eligibility requirements vary by carrier and may change over time.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h2",
+   "html": "<strong>Is the Cheapest Disability Insurance Policy Always the Best Option?</strong>",
+   "text": "Is the Cheapest Disability Insurance Policy Always the Best Option?",
+   "cls": "font_2 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Not necessarily.",
+   "text": "Not necessarily.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Price is an important consideration, but disability insurance policies can differ in their definitions of disability, benefit periods, riders, renewability provisions, exclusions, and other contractual features.",
+   "text": "Price is an important consideration, but disability insurance policies can differ in their definitions of disability, benefit periods, riders, renewability provisions, exclusions, and other contractual features.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A lower premium may be appropriate in some situations, while another individual may place greater value on particular policy provisions or benefits.",
+   "text": "A lower premium may be appropriate in some situations, while another individual may place greater value on particular policy provisions or benefits.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Comparing disability insurance therefore involves evaluating both the cost of coverage and what the policy actually provides.",
+   "text": "Comparing disability insurance therefore involves evaluating both the cost of coverage and what the policy actually provides.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Frequently Asked Questions</strong>",
+   "text": "Frequently Asked Questions",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "How much does disability insurance cost?",
+   "text": "How much does disability insurance cost?",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "There is no single cost for Individual Disability Insurance. Premiums vary based on factors including age, occupation, health, monthly benefit, elimination period, benefit period, and selected policy features. A good baseline to take into account is 2-5% of a client's annual income.",
+   "text": "There is no single cost for Individual Disability Insurance. Premiums vary based on factors including age, occupation, health, monthly benefit, elimination period, benefit period, and selected policy features. A good baseline to take into account is 2-5% of a client's annual income.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "Is disability insurance cheaper when you're younger?",
+   "text": "Is disability insurance cheaper when you're younger?",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Generally, comparable coverage will cost less when purchased at a younger age. Applying earlier may also reduce the likelihood that future changes in health affect underwriting.",
+   "text": "Generally, comparable coverage will cost less when purchased at a younger age. Applying earlier may also reduce the likelihood that future changes in health affect underwriting.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "Does a longer elimination period lower the cost of disability insurance?",
+   "text": "Does a longer elimination period lower the cost of disability insurance?",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Generally, yes. A longer elimination period typically lowers the premium because benefits do not begin until the insured has satisfied a longer waiting period.",
+   "text": "Generally, yes. A longer elimination period typically lowers the premium because benefits do not begin until the insured has satisfied a longer waiting period.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "Do disability insurance riders increase the premium?",
+   "text": "Do disability insurance riders increase the premium?",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Some optional riders and policy features increase the cost of coverage, while others may be included in the base policy. Availability and pricing vary by carrier.",
+   "text": "Some optional riders and policy features increase the cost of coverage, while others may be included in the base policy. Availability and pricing vary by carrier.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Continue Learning</strong>",
+   "text": "Continue Learning",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/individual-disability-insurance",
+   "text": "Individual DI Hub",
+   "target": "_self"
+  }
+ ],
+ "footer": [
+  {
+   "t": "h2",
+   "html": "<strong>CONTACT US</strong>",
+   "text": "CONTACT US",
+   "cls": "font_2 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "CONTACT",
+   "text": "CONTACT",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "LOCATION",
+   "text": "LOCATION",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "OPENING HOURS",
+   "text": "OPENING HOURS",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Email: <a href=\"mailto:quotes@sourcebrokerage.com\">quotes@sourcebrokerage.com</a><br> Phone: 888.543.3634<br>",
+   "text": "Email: quotes@sourcebrokerage.com Phone: 888.543.3634",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "13650 Fiddlesticks Blvd. #202-177, Fort Myers, FL 33912",
+   "text": "13650 Fiddlesticks Blvd. #202-177, Fort Myers, FL 33912",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Mon - Fri: 9am - 6pm est.",
+   "text": "Mon - Fri: 9am - 6pm est.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Saturday: Closed",
+   "text": "Saturday: Closed",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Sunday: Closed",
+   "text": "Sunday: Closed",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "mailto:keith@sourcebrokerage.com?subject=Athlete%20Coverage%20Interest",
+   "text": "Let's Talk",
+   "target": "_self"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/cost-of-disability-insurance",
+   "text": "Back to Top",
+   "target": "_self"
+  },
+  {
+   "t": "p",
+   "html": "© 2026 Source Brokerage, LLC. All Rights Reserved.",
+   "text": "© 2026 Source Brokerage, LLC. All Rights Reserved.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Source Brokerage, LLC of Fort Myers, Florida, founded in 1992, is independently owned and operated and is not affiliated with the Indianapolis-based Source Brokerage acquired by Simplicity Group",
+   "text": "Source Brokerage, LLC of Fort Myers, Florida, founded in 1992, is independently owned and operated and is not affiliated with the Indianapolis-based Source Brokerage acquired by Simplicity Group",
+   "cls": "font_8 wixui-rich-text__text"
+  }
+ ]
+}

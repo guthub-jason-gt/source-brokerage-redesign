@@ -1,0 +1,194 @@
+{
+ "head": {
+  "title": "Disability Insurance Learning Center | Source Brokerage",
+  "desc": "Explore disability insurance resources covering Individual DI, Business DI, specialized solutions, markets, underwriting, and common insurance terminology.",
+  "ogimg": ""
+ },
+ "header": [
+  {
+   "t": "linkopen",
+   "href": "https://www.sourcebrokerage.com"
+  },
+  {
+   "t": "img",
+   "src": "https://static.wixstatic.com/media/1c1eb5_c603470a6e624f599982234cb08c4fd6~mv2.png",
+   "alt": "",
+   "w": "209",
+   "h": "209"
+  },
+  {
+   "t": "linkclose"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<a href=\"https://www.sourcebrokerage.com\">About Us</a>",
+    "<a href=\"https://www.sourcebrokerage.com/our-services\">Our Services</a>",
+    "<a href=\"https://www.sourcebrokerage.com/disability-insurance-learning-center\">Learning Center</a>",
+    "<a href=\"https://www.sourcebrokerage.com/disability-insurance-carriers\">Our Carriers</a>",
+    "<a href=\"https://www.sourcebrokerage.com/quotes\">Quotes</a>",
+    "<a href=\"https://www.sourcebrokerage.com\">Testimonials</a>",
+    "<a href=\"https://www.sourcebrokerage.com/contact-10\">Contact</a>",
+    "More..."
+   ]
+  }
+ ],
+ "main": [
+  {
+   "t": "section",
+   "id": "comp-mk7cd9o7"
+  },
+  {
+   "t": "h2",
+   "html": "What is Disability Insurance?",
+   "text": "What is Disability Insurance?",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Disability insurance is designed to protect a person’s income if they are unable to work due to illness or injury. While life insurance protects loved ones after death and health insurance helps cover medical expenses, disability insurance protects the income that pays for everyday living expenses during working years.",
+   "text": "Disability insurance is designed to protect a person’s income if they are unable to work due to illness or injury. While life insurance protects loved ones after death and health insurance helps cover medical expenses, disability insurance protects the income that pays for everyday living expenses during working years.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "For most people, their ability to earn an income is their most valuable financial asset. Disability insurance helps replace a portion of that income if work is interrupted, allowing financial obligations to continue to be met while recovery takes place.",
+   "text": "For most people, their ability to earn an income is their most valuable financial asset. Disability insurance helps replace a portion of that income if work is interrupted, allowing financial obligations to continue to be met while recovery takes place.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "Explore the Disability Insurance Learning Center",
+   "text": "Explore the Disability Insurance Learning Center",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Educational resources for financial advisors and insurance professionals.",
+   "text": "Educational resources for financial advisors and insurance professionals.",
+   "cls": "font_7 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/disability-insurance-resources",
+   "text": "Disability Insurance Learning Center",
+   "target": "_self"
+  },
+  {
+   "t": "h3",
+   "html": "Why Disability Insurance Matters <br> Many individuals focus on protecting assets and planning for the future, but overlook the risk of losing income due to a disability. The reality is that disabilities are more often caused by illness than by accidents, and even a temporary interruption in income can create significant financial strain.<br> <br> Mortgage payments, rent, utilities, loan obligations, and everyday living expenses do not stop when income does. Disability insurance helps provide financial stability during periods when earning capacity is reduced or eliminated.",
+   "text": "Why Disability Insurance Matters Many individuals focus on protecting assets and planning for the future, but overlook the risk of losing income due to a disability. The reality is that disabilities are more often caused by illness than by accidents, and even a temporary interruption in income can create significant financial strain. Mortgage payments, rent, utilities, loan obligations, and everyday living expenses do not stop when income does. Disability insurance helps provide financial stability during periods when earning capacity is reduced or eliminated.",
+   "cls": "font_5 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "How Disability Insurance Works <br> Disability insurance typically replaces a percentage of earned income if a covered illness or injury prevents someone from working. Benefits are paid after a waiting period and can continue for a defined period of time depending on the policy design.<br> <br> Coverage can be structured in different ways based on income type, occupation, and overall financial planning goals. Policies may be individual or employer based, and can be shown as short term, long term, or a combination of both.",
+   "text": "How Disability Insurance Works Disability insurance typically replaces a percentage of earned income if a covered illness or injury prevents someone from working. Benefits are paid after a waiting period and can continue for a defined period of time depending on the policy design. Coverage can be structured in different ways based on income type, occupation, and overall financial planning goals. Policies may be individual or employer based, and can be shown as short term, long term, or a combination of both.",
+   "cls": "font_5 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Explore our Disability Insurance Learning Center",
+   "text": "Explore our Disability Insurance Learning Center",
+   "cls": "font_2 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Our Disability Insurance Learning Center is designed to help financial advisors and insurance professionals better understand disability insurance planning through practical education, product overviews, planning concepts, case studies, and real-world insights.<br>",
+   "text": "Our Disability Insurance Learning Center is designed to help financial advisors and insurance professionals better understand disability insurance planning through practical education, product overviews, planning concepts, case studies, and real-world insights.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Whether you're learning about business disability insurance, reviewing individual disability insurance solutions, or exploring specialized disability insurance markets, select a topic below to get started.",
+   "text": "Whether you're learning about business disability insurance, reviewing individual disability insurance solutions, or exploring specialized disability insurance markets, select a topic below to get started.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/disability-insurance-resources",
+   "text": "Disability Insurance Learning Center",
+   "target": "_self"
+  }
+ ],
+ "footer": [
+  {
+   "t": "h2",
+   "html": "<strong>CONTACT US</strong>",
+   "text": "CONTACT US",
+   "cls": "font_2 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "CONTACT",
+   "text": "CONTACT",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "LOCATION",
+   "text": "LOCATION",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "OPENING HOURS",
+   "text": "OPENING HOURS",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Email: <a href=\"mailto:quotes@sourcebrokerage.com\">quotes@sourcebrokerage.com</a><br> Phone: 888.543.3634<br>",
+   "text": "Email: quotes@sourcebrokerage.com Phone: 888.543.3634",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "13650 Fiddlesticks Blvd. #202-177, Fort Myers, FL 33912",
+   "text": "13650 Fiddlesticks Blvd. #202-177, Fort Myers, FL 33912",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Mon - Fri: 9am - 6pm est.",
+   "text": "Mon - Fri: 9am - 6pm est.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Saturday: Closed",
+   "text": "Saturday: Closed",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Sunday: Closed",
+   "text": "Sunday: Closed",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "mailto:keith@sourcebrokerage.com?subject=Athlete%20Coverage%20Interest",
+   "text": "Let's Talk",
+   "target": "_self"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/disability-insurance-learning-center",
+   "text": "Back to Top",
+   "target": "_self"
+  },
+  {
+   "t": "p",
+   "html": "© 2026 Source Brokerage, LLC. All Rights Reserved.",
+   "text": "© 2026 Source Brokerage, LLC. All Rights Reserved.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Source Brokerage, LLC of Fort Myers, Florida, founded in 1992, is independently owned and operated and is not affiliated with the Indianapolis-based Source Brokerage acquired by Simplicity Group",
+   "text": "Source Brokerage, LLC of Fort Myers, Florida, founded in 1992, is independently owned and operated and is not affiliated with the Indianapolis-based Source Brokerage acquired by Simplicity Group",
+   "cls": "font_8 wixui-rich-text__text"
+  }
+ ]
+}

@@ -1,0 +1,665 @@
+{
+ "head": {
+  "title": "Disability Insurance Underwriting | Source Brokerage",
+  "desc": "Learn how disability insurance underwriting evaluates medical history, occupation, income, existing coverage, and other factors when reviewing an application.",
+  "ogimg": ""
+ },
+ "header": [
+  {
+   "t": "linkopen",
+   "href": "https://www.sourcebrokerage.com"
+  },
+  {
+   "t": "img",
+   "src": "https://static.wixstatic.com/media/1c1eb5_c603470a6e624f599982234cb08c4fd6~mv2.png",
+   "alt": "",
+   "w": "209",
+   "h": "209"
+  },
+  {
+   "t": "linkclose"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<a href=\"https://www.sourcebrokerage.com\">About Us</a>",
+    "<a href=\"https://www.sourcebrokerage.com/our-services\">Our Services</a>",
+    "<a href=\"https://www.sourcebrokerage.com/disability-insurance-learning-center\">Learning Center</a>",
+    "<a href=\"https://www.sourcebrokerage.com/disability-insurance-carriers\">Our Carriers</a>",
+    "<a href=\"https://www.sourcebrokerage.com/quotes\">Quotes</a>",
+    "<a href=\"https://www.sourcebrokerage.com\">Testimonials</a>",
+    "<a href=\"https://www.sourcebrokerage.com/contact-10\">Contact</a>",
+    "More..."
+   ]
+  }
+ ],
+ "main": [
+  {
+   "t": "section",
+   "id": "comp-msxmp7k8"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/disability-insurance-resources",
+   "text": "Learning Center",
+   "target": "_self"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Disability Insurance Underwriting Insights</strong>",
+   "text": "Disability Insurance Underwriting Insights",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Disability insurance underwriting evaluates an applicant's medical history, occupation, income, existing coverage, and other individual circumstances to determine eligibility for coverage and the terms that may be available.",
+   "text": "Disability insurance underwriting evaluates an applicant's medical history, occupation, income, existing coverage, and other individual circumstances to determine eligibility for coverage and the terms that may be available.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Understanding the basic underwriting process can help financial professionals better prepare clients, identify potential challenges, and set appropriate expectations before an application is submitted.",
+   "text": "Understanding the basic underwriting process can help financial professionals better prepare clients, identify potential challenges, and set appropriate expectations before an application is submitted.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "section",
+   "id": "comp-msxmp7k911"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Understanding Disability Insurance Underwriting</strong>",
+   "text": "Understanding Disability Insurance Underwriting",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Disability insurance underwriting is generally more comprehensive than simply determining whether an applicant is healthy enough to qualify for coverage.",
+   "text": "Disability insurance underwriting is generally more comprehensive than simply determining whether an applicant is healthy enough to qualify for coverage.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Carriers evaluate several components of an applicant's risk, including medical, occupational, and financial underwriting. Depending on the circumstances, additional information or documentation may be required before an underwriting decision can be made.",
+   "text": "Carriers evaluate several components of an applicant's risk, including medical, occupational, and financial underwriting. Depending on the circumstances, additional information or documentation may be required before an underwriting decision can be made.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Underwriting guidelines and carrier appetites can vary, which means the same case may not always receive the same consideration from every disability insurance carrier.",
+   "text": "Underwriting guidelines and carrier appetites can vary, which means the same case may not always receive the same consideration from every disability insurance carrier.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Medical Underwriting</strong>",
+   "text": "Medical Underwriting",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Medical underwriting evaluates an applicant's health and medical history to determine eligibility for coverage and whether any modifications to the policy may be necessary.",
+   "text": "Medical underwriting evaluates an applicant's health and medical history to determine eligibility for coverage and whether any modifications to the policy may be necessary.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Underwriters may consider current and previous diagnoses, medications, treatment history, surgeries, injuries, diagnostic testing, pending procedures, and other medical information.",
+   "text": "Underwriters may consider current and previous diagnoses, medications, treatment history, surgeries, injuries, diagnostic testing, pending procedures, and other medical information.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Depending on the applicant's history, underwriting may result in standard coverage or an offer containing a rating, exclusion, benefit limitation, or other modification.",
+   "text": "Depending on the applicant's history, underwriting may result in standard coverage or an offer containing a rating, exclusion, benefit limitation, or other modification.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Financial Underwriting</strong>",
+   "text": "Financial Underwriting",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Financial underwriting helps determine the amount of disability insurance an applicant may qualify for based on their earned income and existing disability coverage.",
+   "text": "Financial underwriting helps determine the amount of disability insurance an applicant may qualify for based on their earned income and existing disability coverage.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Depending on the applicant's employment and income structure, documentation may include:",
+   "text": "Depending on the applicant's employment and income structure, documentation may include:",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "W-2 income",
+    "Pay statements",
+    "Tax returns",
+    "Employment contracts",
+    "Business tax returns",
+    "Profit and loss statements",
+    "Other supporting financial documentation"
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Financial underwriting can be particularly important for business owners, self-employed individuals, individuals with variable compensation, and highly compensated professionals.",
+   "text": "Financial underwriting can be particularly important for business owners, self-employed individuals, individuals with variable compensation, and highly compensated professionals.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Common Disability Insurance Underwriting Terms</strong>",
+   "text": "Common Disability Insurance Underwriting Terms",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Attending Physician Statement (APS)",
+   "text": "Attending Physician Statement (APS)",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "An Attending Physician Statement is medical information or records obtained from a physician or medical facility to help an underwriter evaluate an applicant's medical history.",
+   "text": "An Attending Physician Statement is medical information or records obtained from a physician or medical facility to help an underwriter evaluate an applicant's medical history.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Preliminary Underwriting Inquiry",
+   "text": "Preliminary Underwriting Inquiry",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A Preliminary Underwriting Inquiry, sometimes referred to as a preliminary inquiry or prelim, is an informal review of an applicant's medical, occupational, or other circumstances before a formal application is submitted.",
+   "text": "A Preliminary Underwriting Inquiry, sometimes referred to as a preliminary inquiry or prelim, is an informal review of an applicant's medical, occupational, or other circumstances before a formal application is submitted.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Preliminary inquiries can help identify potential underwriting concerns and determine which carriers or markets may be appropriate to consider. Any preliminary feedback is generally subject to formal underwriting and review of the complete application.",
+   "text": "Preliminary inquiries can help identify potential underwriting concerns and determine which carriers or markets may be appropriate to consider. Any preliminary feedback is generally subject to formal underwriting and review of the complete application.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Standard Offer",
+   "text": "Standard Offer",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A Standard Offer generally means coverage is offered without an additional underwriting rating or exclusion based on the individual risk being evaluated.",
+   "text": "A Standard Offer generally means coverage is offered without an additional underwriting rating or exclusion based on the individual risk being evaluated.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Rating",
+   "text": "Rating",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A rating is an increase in premium used to account for additional underwriting risk.",
+   "text": "A rating is an increase in premium used to account for additional underwriting risk.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Ratings may result from medical, occupational, or other underwriting considerations and can vary based on the circumstances of the case.",
+   "text": "Ratings may result from medical, occupational, or other underwriting considerations and can vary based on the circumstances of the case.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Exclusion",
+   "text": "Exclusion",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "An exclusion is a policy provision that excludes or limits coverage for a specified medical condition, body part, activity, or other risk.",
+   "text": "An exclusion is a policy provision that excludes or limits coverage for a specified medical condition, body part, activity, or other risk.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "The scope and duration of an exclusion depend on the policy and underwriting decision.",
+   "text": "The scope and duration of an exclusion depend on the policy and underwriting decision.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Policy Modification",
+   "text": "Policy Modification",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A Policy Modification changes some aspect of the coverage originally requested.",
+   "text": "A Policy Modification changes some aspect of the coverage originally requested.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Examples may include a shorter benefit period, reduced monthly benefit, removal or modification of a rider, or another limitation on coverage.",
+   "text": "Examples may include a shorter benefit period, reduced monthly benefit, removal or modification of a rider, or another limitation on coverage.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Postponement",
+   "text": "Postponement",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A postponement means the carrier is not currently able to offer coverage but may be willing to reconsider the applicant at a later date.",
+   "text": "A postponement means the carrier is not currently able to offer coverage but may be willing to reconsider the applicant at a later date.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Postponements may occur when additional recovery, treatment, testing, follow-up, or a period of stability is needed before the risk can be adequately evaluated.",
+   "text": "Postponements may occur when additional recovery, treatment, testing, follow-up, or a period of stability is needed before the risk can be adequately evaluated.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Decline",
+   "text": "Decline",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A decline means the carrier is unable to offer the requested disability insurance coverage based on the information reviewed.",
+   "text": "A decline means the carrier is unable to offer the requested disability insurance coverage based on the information reviewed.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A decline from one carrier does not necessarily mean that every disability insurance carrier or specialized market will reach the same decision.",
+   "text": "A decline from one carrier does not necessarily mean that every disability insurance carrier or specialized market will reach the same decision.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Reconsideration",
+   "text": "Reconsideration",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Reconsideration is a future review of an underwriting decision when permitted by the carrier.",
+   "text": "Reconsideration is a future review of an underwriting decision when permitted by the carrier.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Depending on the circumstances, an exclusion, rating, or other modification may potentially be reviewed after a specified period or when updated information demonstrates sufficient improvement or stability.",
+   "text": "Depending on the circumstances, an exclusion, rating, or other modification may potentially be reviewed after a specified period or when updated information demonstrates sufficient improvement or stability.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Reconsideration is not guaranteed and is subject to the carrier's guidelines at the time of review.",
+   "text": "Reconsideration is not guaranteed and is subject to the carrier's guidelines at the time of review.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Medical Requirements",
+   "text": "Medical Requirements",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Depending on factors such as age, benefit amount, medical history, and carrier requirements, an applicant may be asked to complete additional medical underwriting requirements.",
+   "text": "Depending on factors such as age, benefit amount, medical history, and carrier requirements, an applicant may be asked to complete additional medical underwriting requirements.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "These may include medical records, an insurance medical examination, laboratory testing, or other supporting information.",
+   "text": "These may include medical records, an insurance medical examination, laboratory testing, or other supporting information.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Financial Documentation",
+   "text": "Financial Documentation",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Financial documentation is information used to verify an applicant's income and determine the amount of disability insurance that may be available.",
+   "text": "Financial documentation is information used to verify an applicant's income and determine the amount of disability insurance that may be available.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Requirements vary based on the applicant's employment status, income structure, amount of coverage requested, and carrier guidelines.",
+   "text": "Requirements vary based on the applicant's employment status, income structure, amount of coverage requested, and carrier guidelines.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Occupational Class",
+   "text": "Occupational Class",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "An Occupational Class is a classification assigned based on an applicant's occupation and actual job duties.",
+   "text": "An Occupational Class is a classification assigned based on an applicant's occupation and actual job duties.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Occupational class can influence premium, available benefit periods, policy features, and eligibility for coverage.",
+   "text": "Occupational class can influence premium, available benefit periods, policy features, and eligibility for coverage.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Participation Limits",
+   "text": "Participation Limits",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Participation limits are carrier guidelines used to determine how much disability insurance may be available after considering the applicant's income and existing disability coverage.",
+   "text": "Participation limits are carrier guidelines used to determine how much disability insurance may be available after considering the applicant's income and existing disability coverage.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Existing Individual DI, Group LTD, and other applicable disability benefits may affect the amount of additional coverage available.",
+   "text": "Existing Individual DI, Group LTD, and other applicable disability benefits may affect the amount of additional coverage available.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h3",
+   "html": "Informal vs. Formal Underwriting",
+   "text": "Informal vs. Formal Underwriting",
+   "cls": "font_3 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Informal underwriting can provide preliminary guidance about a potential case before a formal application is submitted.",
+   "text": "Informal underwriting can provide preliminary guidance about a potential case before a formal application is submitted.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Formal underwriting occurs after an application is submitted and the carrier reviews the information and requirements necessary to make an official underwriting decision.",
+   "text": "Formal underwriting occurs after an application is submitted and the carrier reviews the information and requirements necessary to make an official underwriting decision.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Preliminary underwriting feedback should not be considered a guarantee of the final underwriting outcome.",
+   "text": "Preliminary underwriting feedback should not be considered a guarantee of the final underwriting outcome.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>What Can Affect a Disability Insurance Underwriting Decision?</strong>",
+   "text": "What Can Affect a Disability Insurance Underwriting Decision?",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Every disability insurance application is evaluated individually, but common considerations may include:",
+   "text": "Every disability insurance application is evaluated individually, but common considerations may include:",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "Medical history",
+    "Current medications",
+    "Recent or pending medical treatment",
+    "Occupation and occupational duties",
+    "Income and compensation structure",
+    "Existing disability insurance",
+    "Amount of coverage requested",
+    "Foreign travel or residency",
+    "Aviation or certain recreational activities",
+    "Financial history and documentation",
+    "Previous disability insurance underwriting history",
+    "Other individual risk factors"
+   ]
+  },
+  {
+   "t": "p",
+   "html": "The importance of each factor depends on the circumstances of the case and the carrier evaluating the application.",
+   "text": "The importance of each factor depends on the circumstances of the case and the carrier evaluating the application.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Can Different Carriers View the Same Case Differently?</strong>",
+   "text": "Can Different Carriers View the Same Case Differently?",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Yes. Disability insurance carriers can have different underwriting guidelines, occupational classifications, product structures, and overall risk appetites.",
+   "text": "Yes. Disability insurance carriers can have different underwriting guidelines, occupational classifications, product structures, and overall risk appetites.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "A medical condition, occupation, financial circumstance, or other risk that presents a challenge with one carrier may receive different consideration from another.",
+   "text": "A medical condition, occupation, financial circumstance, or other risk that presents a challenge with one carrier may receive different consideration from another.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "This is one reason carrier selection can be an important part of the disability insurance underwriting process, particularly when a case involves unusual medical, occupational, or financial circumstances.",
+   "text": "This is one reason carrier selection can be an important part of the disability insurance underwriting process, particularly when a case involves unusual medical, occupational, or financial circumstances.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Every Disability Insurance Case Is Different</strong>",
+   "text": "Every Disability Insurance Case Is Different",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Disability insurance underwriting is highly individualized. Two applicants with the same diagnosis, occupation, or income may receive different underwriting outcomes based on the specific circumstances of their cases.",
+   "text": "Disability insurance underwriting is highly individualized. Two applicants with the same diagnosis, occupation, or income may receive different underwriting outcomes based on the specific circumstances of their cases.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "An applicant's complete medical history, occupational duties, financial circumstances, existing coverage, and other risk factors can all influence the final decision.",
+   "text": "An applicant's complete medical history, occupational duties, financial circumstances, existing coverage, and other risk factors can all influence the final decision.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Understanding the complete circumstances of a case before submitting an application can help identify potential underwriting challenges and determine which disability insurance markets may be appropriate to consider.",
+   "text": "Understanding the complete circumstances of a case before submitting an application can help identify potential underwriting challenges and determine which disability insurance markets may be appropriate to consider.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "<strong>Frequently Asked Questions</strong>",
+   "text": "Frequently Asked Questions",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "How long does Disability Insurance underwriting take?",
+   "text": "How long does Disability Insurance underwriting take?",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Underwriting time can vary significantly depending on the applicant, carrier, and information required. Cases requiring medical records, additional financial documentation, or other follow-up may take longer than applications requiring minimal additional information.",
+   "text": "Underwriting time can vary significantly depending on the applicant, carrier, and information required. Cases requiring medical records, additional financial documentation, or other follow-up may take longer than applications requiring minimal additional information.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "Does a medical condition automatically prevent someone from obtaining Disability Insurance?",
+   "text": "Does a medical condition automatically prevent someone from obtaining Disability Insurance?",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "No. Medical conditions are evaluated based on the individual circumstances of the case. Depending on the condition and history, coverage may be available as applied for or with a rating, exclusion, modification, or other underwriting consideration.",
+   "text": "No. Medical conditions are evaluated based on the individual circumstances of the case. Depending on the condition and history, coverage may be available as applied for or with a rating, exclusion, modification, or other underwriting consideration.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "Can a Disability Insurance exclusion or rating ever be removed?",
+   "text": "Can a Disability Insurance exclusion or rating ever be removed?",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Potentially, certain underwriting decisions may be eligible for reconsideration if permitted by the carrier and supported by updated medical or other information. Reconsideration is not guaranteed.",
+   "text": "Potentially, certain underwriting decisions may be eligible for reconsideration if permitted by the carrier and supported by updated medical or other information. Reconsideration is not guaranteed.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "Does a Disability Insurance decline mean no coverage is available?",
+   "text": "Does a Disability Insurance decline mean no coverage is available?",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Not necessarily. Different carriers and specialized insurance markets may evaluate risks differently. However, there are circumstances where coverage may not be available.",
+   "text": "Not necessarily. Different carriers and specialized insurance markets may evaluate risks differently. However, there are circumstances where coverage may not be available.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "h1",
+   "html": "Need Help With a Case?",
+   "text": "Need Help With a Case?",
+   "cls": "font_0 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Disability insurance underwriting can vary significantly based on medical history, occupation, income, existing coverage, and individual circumstances.",
+   "text": "Disability insurance underwriting can vary significantly based on medical history, occupation, income, existing coverage, and individual circumstances.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "While this guide provides general educational information, carrier underwriting guidelines and risk appetites can differ.",
+   "text": "While this guide provides general educational information, carrier underwriting guidelines and risk appetites can differ.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "If you're working on a case with potential medical, occupational, or financial underwriting concerns, Source Brokerage can help evaluate the circumstances and identify appropriate carriers or markets to consider.",
+   "text": "If you're working on a case with potential medical, occupational, or financial underwriting concerns, Source Brokerage can help evaluate the circumstances and identify appropriate carriers or markets to consider.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Request a Disability Insurance Quote",
+   "text": "Request a Disability Insurance Quote",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/quotes",
+   "text": "Quotes",
+   "target": "_self"
+  }
+ ],
+ "footer": [
+  {
+   "t": "h2",
+   "html": "<strong>CONTACT US</strong>",
+   "text": "CONTACT US",
+   "cls": "font_2 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "CONTACT",
+   "text": "CONTACT",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "LOCATION",
+   "text": "LOCATION",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "h6",
+   "html": "OPENING HOURS",
+   "text": "OPENING HOURS",
+   "cls": "font_6 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Email: <a href=\"mailto:quotes@sourcebrokerage.com\">quotes@sourcebrokerage.com</a><br> Phone: 888.543.3634<br>",
+   "text": "Email: quotes@sourcebrokerage.com Phone: 888.543.3634",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "13650 Fiddlesticks Blvd. #202-177, Fort Myers, FL 33912",
+   "text": "13650 Fiddlesticks Blvd. #202-177, Fort Myers, FL 33912",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Mon - Fri: 9am - 6pm est.",
+   "text": "Mon - Fri: 9am - 6pm est.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Saturday: Closed",
+   "text": "Saturday: Closed",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Sunday: Closed",
+   "text": "Sunday: Closed",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "button",
+   "href": "mailto:keith@sourcebrokerage.com?subject=Athlete%20Coverage%20Interest",
+   "text": "Let's Talk",
+   "target": "_self"
+  },
+  {
+   "t": "button",
+   "href": "https://www.sourcebrokerage.com/disability-insurance-underwriting",
+   "text": "Back to Top",
+   "target": "_self"
+  },
+  {
+   "t": "p",
+   "html": "© 2026 Source Brokerage, LLC. All Rights Reserved.",
+   "text": "© 2026 Source Brokerage, LLC. All Rights Reserved.",
+   "cls": "font_8 wixui-rich-text__text"
+  },
+  {
+   "t": "p",
+   "html": "Source Brokerage, LLC of Fort Myers, Florida, founded in 1992, is independently owned and operated and is not affiliated with the Indianapolis-based Source Brokerage acquired by Simplicity Group",
+   "text": "Source Brokerage, LLC of Fort Myers, Florida, founded in 1992, is independently owned and operated and is not affiliated with the Indianapolis-based Source Brokerage acquired by Simplicity Group",
+   "cls": "font_8 wixui-rich-text__text"
+  }
+ ]
+}
